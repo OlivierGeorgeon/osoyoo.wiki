@@ -38,7 +38,7 @@ This library comes from https://github.com/jarzebski/Arduino-MPU6050 so it can a
 
 ## Arduino_JSON
 
-Install from the library manager:
+Install Arduino_JSON by Arduino from the library manager:
 ![Install_Arduino_json](https://user-images.githubusercontent.com/11695651/125329184-7891c600-e345-11eb-857b-185678f818ce.PNG)
 
 Don't mistake it with the library `ArduinoJSON` by Benoit Blanchon.
