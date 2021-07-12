@@ -16,6 +16,12 @@
 
 ## MPU6050
 
+After looking at a few alternatives, I used this one because it was provided with my [Arduino kit by Elegoo](https://www.elegoo.com/collections/mega-2560-starter-kits/products/elegoo-mega-2560-the-most-complete-starter-kit): 
+
+Downloaded from https://www.elegoo.com/pages/arduino-kits-support-files
+[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit)
+From https://github.com/jarzebski/Arduino-MPU6050 
+
 ## Aduino_JSON
 
 Install from the library manager:
