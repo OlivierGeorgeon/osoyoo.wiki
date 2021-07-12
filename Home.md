@@ -15,7 +15,7 @@ Github address: https://github.com/OlivierGeorgeon/osoyoo.git
 
 ## Configure Arduino IDE
 
-If you are using Pycharm as your Arduino editor, in the Arduino IDE preferences, check "Use an external editor".
+If, like me, you are using Pycharm as your Arduino editor, in the Arduino IDE preferences, check "Use an external editor".
 
 # Install the Arduino libraries
 
