@@ -27,10 +27,12 @@ I Downloaded if from [arduino-kits-support-files](https://www.elegoo.com/pages/a
 
 This library comes from https://github.com/jarzebski/Arduino-MPU6050 so it can also be downloaded from there (not tested). 
 
-## Aduino_JSON
+## Arduino_JSON
 
 Install from the library manager:
 ![Install_Arduino_json](https://user-images.githubusercontent.com/11695651/125329184-7891c600-e345-11eb-857b-185678f818ce.PNG)
+
+Don't mistake it with `ArduinoJSON`.
 
 # Local parameters
 
