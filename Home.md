@@ -51,3 +51,6 @@ Alternatively, to let the robot provide its own wifi `osoyoo_robot` as an access
 ```
 #define SECRET_WIFI_TYPE "AP"
 ```
+Find the robot IP address in the serial terminal 
+
+![serial](https://user-images.githubusercontent.com/11695651/125333878-07eda800-e34b-11eb-94cb-8c4eecdee014.PNG)
