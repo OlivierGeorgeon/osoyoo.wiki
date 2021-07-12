@@ -32,7 +32,7 @@ The [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-m
 After looking at a few alternatives, I chose the MPU6050 library provided with my [Arduino kit by Elegoo](https://www.elegoo.com/collections/mega-2560-starter-kits/products/elegoo-mega-2560-the-most-complete-starter-kit).
 
 I Downloaded if from [arduino-kits-support-files](https://www.elegoo.com/pages/arduino-kits-support-files). Choose file 
-[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit). It contains the whole pedagogicial material. 
+[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit). It contains the whole pedagogicial material, including the wiring diagram. 
 
 This library comes from https://github.com/jarzebski/Arduino-MPU6050 so it can also be downloaded from there (not tested). 
 
