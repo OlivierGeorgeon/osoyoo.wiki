@@ -38,7 +38,7 @@ Install from the library manager:
 
 In the `osoyoo_car_enacter` folder, next to the `osoyoo_car_enacter.ino` file, create the file `arduino_secrets.h` 
 
-To let the robot connect as a station (STA) to your own wifi, `arduino_secrets.h` must contain:
+To let the robot connect to your own wifi as a station (STA), `arduino_secrets.h` must contain:
 
 ```
 #define SECRET_WIFI_TYPE "STA"
@@ -46,7 +46,7 @@ To let the robot connect as a station (STA) to your own wifi, `arduino_secrets.h
 #define SECRET_PASS "<your password>"
 ```
 
-Alternatively, to let the robot provide its own access point (AP) `osoyoo_robot`,  `arduino_secrets.h` must contain:
+Alternatively, to let the robot provide its own wifi `osoyoo_robot` as an access point (AP),  `arduino_secrets.h` must contain:
 
 ```
 #define SECRET_WIFI_TYPE "AP"
