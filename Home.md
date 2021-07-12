@@ -10,17 +10,15 @@ From https://github.com/OlivierGeorgeon/osoyoo.git
 
 # Install the Arduino libraries
 
-## WifiEsp-master
+## The libraries recommended by Osoyoo
 
-Downloade the zip file: [WiFiEsp-master.zip](https://osoyoo.com/driver/mecanum_metal_chassis/for_mega2560/WiFiEsp-master.zip).
+The [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) will walk you through the installation of the libraries:  
 
-I learned to use it from [Osoyoo Omni-wheel robot car lesson 5](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robot-car-kit-v1-lesson-5-wifi-control-robot-car/). 
+1. Servo
+2. HC-SR04
+3. WifiEsp-master ([Lesson 5](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robot-car-kit-v1-lesson-5-wifi-control-robot-car/)  : [WiFiEsp-master.zip](https://osoyoo.com/driver/mecanum_metal_chassis/for_mega2560/WiFiEsp-master.zip))
 
-## Servo
-
-## HC-SR04
-
-## MPU6050
+## MPU6050 
 
 After looking at a few alternatives, I chose the MPU6050 library provided with my [Arduino kit by Elegoo](https://www.elegoo.com/collections/mega-2560-starter-kits/products/elegoo-mega-2560-the-most-complete-starter-kit).
 
