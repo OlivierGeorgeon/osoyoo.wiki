@@ -18,8 +18,8 @@
 
 After looking at a few alternatives, I used this one because it was provided with my [Arduino kit by Elegoo](https://www.elegoo.com/collections/mega-2560-starter-kits/products/elegoo-mega-2560-the-most-complete-starter-kit): 
 
-I Downloaded if from [arduino-kits-support-files](https://www.elegoo.com/pages/arduino-kits-support-files). Choose: 
-[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit)
+I Downloaded if from [arduino-kits-support-files](https://www.elegoo.com/pages/arduino-kits-support-files). Choose file 
+[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit). I contains the whole pedagogicial material. 
 
 But it can be downloaded from https://github.com/jarzebski/Arduino-MPU6050 
 
