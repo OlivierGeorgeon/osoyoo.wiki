@@ -6,6 +6,8 @@
 
 ## Clone the project 
 
+From https://github.com/OlivierGeorgeon/osoyoo.git
+
 # Install the Arduino libraries
 
 ## WifiEsp-master
