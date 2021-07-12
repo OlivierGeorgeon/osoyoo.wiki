@@ -9,7 +9,7 @@ To associate C/C++ syntax highlighting with `.ino` files, follow [Sawyer McLane'
 
 ## Clone the project 
 
-You can clone the project directly from within Pycharm as explained [here](https://www.jetbrains.com/help/pycharm/manage-projects-hosted-on-github.html#clone-from-GitHub). 
+You can clone the project directly from within Pycharm as explained in [Pycharm documentation](https://www.jetbrains.com/help/pycharm/manage-projects-hosted-on-github.html#clone-from-GitHub). 
 
 Github address: https://github.com/OlivierGeorgeon/osoyoo.git
 
