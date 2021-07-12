@@ -36,3 +36,10 @@ Install from the library manager:
 
 ## Wifi 
 
+Create a file arduino_secrets.h in the osoyoo_car_enacter folder next to the osoyoo_car_enacter.ino file 👍 
+
+```
+#define SECRET_WIFI_TYPE "STA"
+#define SECRET_SSID "<your wifi SSID>"
+#define SECRET_PASS "<your password>"
+```
