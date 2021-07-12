@@ -6,7 +6,7 @@ From https://www.jetbrains.com/pycharm/
 
 I am using pycharm to develop the python program as well as the Arduino program (C++).
 
-To associate C/C++ synthax highlightening with `.ino` files, follow [this tutoral](https://samclane.dev/Pycharm-Arduino/). 
+To associate C/C++ synthax highlighting with `.ino` files, follow [this tutoral](https://samclane.dev/Pycharm-Arduino/). 
 
 ## Install Arduino IDE
 
