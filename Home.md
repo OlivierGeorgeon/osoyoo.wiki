@@ -23,7 +23,7 @@ I learned to use it from [Osoyoo Omni-wheel robot car lesson 5](https://osoyoo.c
 After looking at a few alternatives, I chose the one provided with my [Arduino kit by Elegoo](https://www.elegoo.com/collections/mega-2560-starter-kits/products/elegoo-mega-2560-the-most-complete-starter-kit).
 
 I Downloaded if from [arduino-kits-support-files](https://www.elegoo.com/pages/arduino-kits-support-files). Choose file 
-[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit). I contains the whole pedagogicial material. 
+[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit). It contains the whole pedagogicial material. 
 
 It comes from https://github.com/jarzebski/Arduino-MPU6050 so it can also be downloaded from there. 
 
