@@ -4,8 +4,8 @@
 
 From https://www.jetbrains.com/pycharm/
 
-I am using pycharm to develop the python program as well as the Arduino program.
-To associate C/C++ synthax highlighting with `.ino` files, follow [Sawyer McLane's tutoral](https://samclane.dev/Pycharm-Arduino/). 
+I am using Pycharm to develop the python program as well as the Arduino program.
+To associate C/C++ syntax highlighting with `.ino` files, follow [Sawyer McLane's tutoral](https://samclane.dev/Pycharm-Arduino/). 
 
 ## Clone the project 
 
@@ -13,10 +13,9 @@ You can clone the project directly from within Pycharm as explained [here](https
 
 Github address: https://github.com/OlivierGeorgeon/osoyoo.git
 
-## Install Arduino IDE
+## Configure Arduino IDE
 
-
-
+If you are using Pycharm as your Arduino editor, in the Arduino IDE preferences, check "Use an external editor".
 
 # Install the Arduino libraries
 
