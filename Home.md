@@ -19,6 +19,10 @@ If, like me, you are using Pycharm as your Arduino editor, in the Arduino IDE pr
 
 # Install the Arduino libraries
 
+![Librairies arduino](https://user-images.githubusercontent.com/11695651/139211815-307cdb34-1783-49a3-a3a2-497158a989e0.PNG)
+
+Figure 1: The libraries in the Arduino folder
+
 ## The libraries recommended by Osoyoo
 
 The [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) will walk you through the installation of the libraries:  
