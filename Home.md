@@ -35,10 +35,16 @@ The [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-m
 
 Use the MPU6050 library by Korneliusz Jarzebski. Download the `MPU6050.h` and `MPU6050.cpp` from https://github.com/jarzebski/Arduino-MPU6050 and place them in your `arduino/library/MPU6050` folder (Figure 1).
 
-After looking at a few alternatives, I chose this library because it was also provided with my [Arduino kit by Elegoo](https://www.elegoo.com/collections/mega-2560-starter-kits/products/elegoo-mega-2560-the-most-complete-starter-kit).
+Then you I had to edit the `MPU6050.cpp`
 
+![Modif MU6050_library](https://user-images.githubusercontent.com/11695651/139214270-3739bf2b-64f3-4326-9bd4-39f3e330e921.PNG)
+
+Figure 2: Comment the return false; in line 56
+
+After looking at a few alternatives, I chose this library because it was also provided with my [Arduino kit by Elegoo](https://www.elegoo.com/collections/mega-2560-starter-kits/products/elegoo-mega-2560-the-most-complete-starter-kit).
 It is provided in the [arduino-kits-support-files](https://www.elegoo.com/pages/arduino-kits-support-files). Choose file 
 [Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit). It contains the whole pedagogicial material, including the electronic wiring diagram. 
+
 
 ## Arduino_JSON
 
