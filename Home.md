@@ -38,7 +38,7 @@ Use the MPU6050 library by Korneliusz Jarzebski. Download the `MPU6050.h` and `M
 After looking at a few alternatives, I chose this library beacause it was also provided with my [Arduino kit by Elegoo](https://www.elegoo.com/collections/mega-2560-starter-kits/products/elegoo-mega-2560-the-most-complete-starter-kit).
 
 It is provided in the [arduino-kits-support-files](https://www.elegoo.com/pages/arduino-kits-support-files). Choose file 
-[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit). It contains the whole pedagogicial material, including the wiring diagram. 
+[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit). It contains the whole pedagogicial material, including the electronic wiring diagram. 
 
 ## Arduino_JSON
 
