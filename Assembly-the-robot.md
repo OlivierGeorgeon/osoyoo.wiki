@@ -21,3 +21,6 @@ Figure 2: Photo of the GY521 on the OSOYOO Robot
 ![IMG-7160](https://user-images.githubusercontent.com/11695651/139857630-5b6ecc11-9203-4616-9dc1-58d508643d58.jpg)
 Figure 3: Photo of the GY-86 on the OSOYOO Robot
 
+# Connect the servo
+
+I connected the control of the servo to `PIN 4` instead of `PIN 13` to avoid the head jittering when downloading the sketch. 
