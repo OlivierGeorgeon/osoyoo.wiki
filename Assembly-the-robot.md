@@ -23,4 +23,4 @@ Figure 3: Photo of the GY-86 on the OSOYOO Robot
 
 # Connect the servo
 
-I connected the control of the servo to `PIN 4` instead of `PIN 13` to avoid the head jittering when downloading the sketch. 
+I connected the control of the servo to `PIN 4` instead of `PIN 13` to avoid the head jittering when downloading the sketch. Make sure it is configured accordingly in file `Head_echo_alignment.cpp`.
