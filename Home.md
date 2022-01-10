@@ -53,6 +53,10 @@ Install Arduino_JSON by Arduino from the library manager:
 
 Don't mistake it with the library `ArduinoJSON` by Benoit Blanchon.
 
+## HMC5883L
+
+Install the library HMC5883L to use the Compass
+
 # Local parameters
 
 ## Wifi 
