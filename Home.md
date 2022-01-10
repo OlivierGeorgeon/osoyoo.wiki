@@ -55,7 +55,7 @@ Don't mistake it with the library `ArduinoJSON` by Benoit Blanchon.
 
 ## HMC5883L
 
-Install the library HMC5883L to use the Compass
+Install the library HMC5883L to use the Compass from https://github.com/jarzebski/Arduino-HMC5883L
 
 # Local parameters
 
