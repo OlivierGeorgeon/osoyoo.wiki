@@ -55,7 +55,8 @@ Don't mistake it with the library `ArduinoJSON` by Benoit Blanchon.
 
 ## HMC5883L
 
-Install the library HMC5883L to use the Compass from https://github.com/jarzebski/Arduino-HMC5883L
+To use the Compass on the card GY-86,
+install the library HMC5883L  from https://github.com/jarzebski/Arduino-HMC5883L
 
 # Local parameters
 
