@@ -63,8 +63,8 @@ https://github.com/jarzebski/Arduino-HMC5883L/tree/master/HMC5883L_compass_MPU60
 and analized the logs in the console until I could find the right calibration values. In my case, line 54:
 
 ```
-// Set calibration offset. See HMC5883L_calibration.ino`
-compass.setOffset(1475, -1685); `
+// Set calibration offset. See HMC5883L_calibration.ino
+compass.setOffset(1475, -1685);
 ```
 
 # Local parameters
