@@ -24,4 +24,4 @@ Figure 3: Photo of the GY-86 on the OSOYOO Robot
 
 I connected the control of the servo to `PIN 4` instead of `PIN 13` to avoid the head jittering when downloading the sketch. Make sure it is configured accordingly in file `Head_echo_alignment.cpp`.
 
-Still, the servo `LACC200610`  provided by Osoyoo was jittering when the wheels were moving. This was solved by using the `SG90` servo from my Elegoo kit.
+Still, the servo `LACC200610`  provided by Osoyoo was jittering when the wheels were moving. It turned out it was defective. I had to replace it with the `SG90` servo from my Elegoo kit.
