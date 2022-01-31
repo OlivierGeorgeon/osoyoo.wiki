@@ -15,10 +15,10 @@ Figure 1: wiring diagram of GY521 imu
 
 ![Osoyoo_imu](https://user-images.githubusercontent.com/11695651/139856552-dfba9e76-688f-431d-bcc9-24b77fa530ab.jpg)
 
-Figure 2: Photo of the GY521 on the OSOYOO Robot
+Figure 2: Photo of the GY521 on the OSOYOO Robot with its pins soldered downwards
 
 ![IMG-7160](https://user-images.githubusercontent.com/11695651/139857630-5b6ecc11-9203-4616-9dc1-58d508643d58.jpg)
-Figure 3: Photo of the GY-86 on the OSOYOO Robot
+Figure 3: Photo of the GY-86 on the OSOYOO Robot with its pins soldered upwards
 
 # Connect the servo
 
