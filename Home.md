@@ -56,7 +56,16 @@ Don't mistake it with the library `ArduinoJSON` by Benoit Blanchon.
 ## HMC5883L
 
 To use the Compass on the card GY-86,
-install the library HMC5883L  from https://github.com/jarzebski/Arduino-HMC5883L
+install the library HMC5883L  from https://github.com/jarzebski/Arduino-HMC5883L.
+
+You need to find the offset values to calibrate the compass. I ran the demo file 
+https://github.com/jarzebski/Arduino-HMC5883L/tree/master/HMC5883L_compass_MPU6050
+and analized the logs in the console until I could find the right calibration values. In my case, line 54:
+
+```
+// Set calibration offset. See HMC5883L_calibration.ino`
+compass.setOffset(1475, -1685); `
+```
 
 # Local parameters
 
