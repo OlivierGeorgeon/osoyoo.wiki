@@ -19,7 +19,7 @@ If, like me, you are using Pycharm as your Arduino editor, in the Arduino IDE pr
 
 # Install the Arduino libraries
 
-![Librairies arduino](https://user-images.githubusercontent.com/11695651/139211815-307cdb34-1783-49a3-a3a2-497158a989e0.PNG)
+![Librairies arduino2](https://user-images.githubusercontent.com/11695651/151774980-e8ebc2b9-4618-4515-8b5a-862e3631c69c.PNG)
 
 Figure 1: The libraries in the Arduino folder
 
