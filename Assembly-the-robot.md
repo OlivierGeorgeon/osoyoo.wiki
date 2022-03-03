@@ -1,6 +1,6 @@
 # Assembly the robot
 
-Follow the instractions provided bu OSOYOO: 
+Follow the instructions provided by OSOYOO: 
 
 https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/
 
