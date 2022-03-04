@@ -24,4 +24,4 @@ Figure 3: Photo of the GY-86 on the OSOYOO Robot with its pins soldered upwards
 
 The Osoyoo wiring connects the servo to `PIN 13` but instead I moved it to `PIN 4` to avoid the head jittering when downloading the sketch. Make sure the `ROBOT_SERVO_PIN` is configured accordingly in file `Robot_define.h`.
 
-Still, the servo `LACC200610`  provided by Osoyoo was jittering when the wheels were moving. It turned out it was defective. I had to replace it with the `SG90` servo from my Elegoo kit.
+Still, the servo `LACC200610` provided by Osoyoo is jittering when the wheels are moving. I replaced it with the `SG90` servo from my Elegoo kit. (This happened on two of our robots)
