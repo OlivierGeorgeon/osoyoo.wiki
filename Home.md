@@ -41,7 +41,7 @@ In file MPU6050.cpp, add this line after Wire.begin() in line 38 (documentation 
 Wire.setWireTimeout( 25000, true);
 ```
 
-Then I had to edit the `MPU6050.cpp` to prevent it from aborting the initialization process when the address is not 0x68:
+Also, I had to edit the `MPU6050.cpp` to prevent it from aborting the initialization process when the address is not 0x68:
 
 ![Modif MU6050_library](https://user-images.githubusercontent.com/11695651/139214270-3739bf2b-64f3-4326-9bd4-39f3e330e921.PNG)
 
