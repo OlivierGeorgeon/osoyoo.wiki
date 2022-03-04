@@ -35,6 +35,12 @@ The [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-m
 
 Use the MPU6050 library by Korneliusz Jarzebski. Download the `MPU6050.h` and `MPU6050.cpp` from https://github.com/jarzebski/Arduino-MPU6050 and place them in your `arduino/library/MPU6050` folder (Figure 1).
 
+I had to add a timeout to avoid freezing the main loop if the MPU6050 is not responding. This seems to happen because of noise caused by the motors. 
+In file MPU6050.cpp, ddd this line in after Wire.begin() in line 38: 
+```
+Wire.setWireTimeout( 25000, true);
+```
+
 Then I had to edit the `MPU6050.cpp` to prevent it from aborting the initialization process when the address is not 0x68:
 
 ![Modif MU6050_library](https://user-images.githubusercontent.com/11695651/139214270-3739bf2b-64f3-4326-9bd4-39f3e330e921.PNG)
