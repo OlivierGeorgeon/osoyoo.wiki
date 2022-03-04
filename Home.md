@@ -48,8 +48,8 @@ Also, I had to edit the `MPU6050.cpp` to prevent it from aborting the initializa
 Figure 2: Comment the return false; in line 56
 
 After looking at a few alternatives, I chose this library because it was also provided with my [Arduino kit by Elegoo](https://www.elegoo.com/collections/mega-2560-starter-kits/products/elegoo-mega-2560-the-most-complete-starter-kit).
-It is provided in the [arduino-kits-support-files](https://www.elegoo.com/pages/arduino-kits-support-files). Choose file 
-[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit). It contains the whole pedagogicial material, including the electronic wiring diagram. 
+It is provided in the [arduino-kits-support-files](https://www.elegoo.com/pages/arduino-kits-support-files). The file 
+[Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit) contains the whole pedagogical material, including the electronic wiring diagram. 
 
 
 ## Arduino_JSON
