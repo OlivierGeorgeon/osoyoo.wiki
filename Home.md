@@ -65,7 +65,7 @@ To use the Compass on the card GY-86,
 install the library HMC5883L  from https://github.com/jarzebski/Arduino-HMC5883L.
 
 You need to find the offset values to calibrate the compass. I ran the demo file 
-https://github.com/jarzebski/Arduino-HMC5883L/tree/master/HMC5883L_compass_MPU6050
+https://github.com/jarzebski/Arduino-HMC5883L/tree/master/HMC5883L_calibrate_MPU6050
 and analized the logs in the console until I could find the right calibration values. In my case, line 54:
 
 ```
