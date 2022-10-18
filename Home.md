@@ -77,7 +77,7 @@ compass.setOffset(1475, -1685);
 
 ## Wifi 
 
-In the `osoyoo_car_enacter` folder, next to the `osoyoo_car_enacter.ino` file, create the file `arduino_secrets.h` 
+In the `autocat_enacter` folder, next to the `autocat_enacter.ino` file, create the file `arduino_secrets.h` 
 
 To let the robot connect to your own wifi as a station (STA), `arduino_secrets.h` must contain:
 
