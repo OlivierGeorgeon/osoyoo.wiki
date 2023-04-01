@@ -32,7 +32,7 @@ Use the "long" two-hole version of the TCS34725. It has two LEDs, and the holes 
 Wire it to the Arduino MEGA according to Table 1. 
 Use PINs 20 and 21 for SDA and SCL because the other SDA and SCL PINs are used for the IMU. They are the same. 
 For the power line, I used the 3v yellow PINs on the Wifi Shield. 
-Alternatively, the Vin PIN can be connected to 5v.
+Alternatively, the VIN PIN can be connected to a 5V PIN (red).
 
 ![IMG_8115](https://user-images.githubusercontent.com/11695651/229270982-c6d02f3a-db68-4b3a-a110-0910c88de84a.JPG)
 Figure 4: TCS34725 mounted on two 40 mm pillars between the front wheel motors
@@ -43,7 +43,7 @@ Figure 5: TCS34725 to Arduino MEGA wiring
 Table 1: PIN connection
 |TCS34725 |MEGA2560 ||
 |---|---|---|
-|3.3v|3v| On the Wifi Shield, yellow slots|
+|3v3|3v| On the Wifi Shield, yellow slots|
 |GND|GND| On the Wifi Shield, black|
 |SDA|SDA 20| |
 |SCL|SCL 21| |
