@@ -34,8 +34,7 @@ Figure 4: TCS34725 mounted on two 40 mm pillars between the front wheel motors
 ![IMG_8111](https://user-images.githubusercontent.com/11695651/229271282-8f59b321-83d1-41a0-b1b4-20df9120ef7a.JPG)
 Figure 5: TCS34725 to Arduino MEGA wiring
 
-More information on the [TCS34725 adafruit webpage](https://learn.adafruit.com/adafruit-color-sensors/overview).
-
+Table 1: PIN connection
 |TCS34725 |MEGA ||
 |---|---|---|
 |3.3v|3v| On the Wifi Shield, yellow slots|
@@ -43,3 +42,6 @@ More information on the [TCS34725 adafruit webpage](https://learn.adafruit.com/a
 |SDA|SDA 20| We used the ther SDA pin for the IMO, they are the same|
 |SCL|SCL 21||
 |LED|53|Digital output|
+
+More information on the [TCS34725 adafruit webpage](https://learn.adafruit.com/adafruit-color-sensors/overview).
+
