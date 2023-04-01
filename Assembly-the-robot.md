@@ -30,3 +30,6 @@ Still, the servo `LACC200610` provided by Osoyoo is jittering when the wheels ar
 
 ![IMG_8115](https://user-images.githubusercontent.com/11695651/229270982-c6d02f3a-db68-4b3a-a110-0910c88de84a.JPG)
 Figure 4: TCS34725 mounted on two 40 mm pillars between the front wheel motors
+
+![IMG_8111](https://user-images.githubusercontent.com/11695651/229271282-8f59b321-83d1-41a0-b1b4-20df9120ef7a.JPG)
+Figure 5: TCS34725 to Arduino MEGA wiring
