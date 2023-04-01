@@ -29,4 +29,4 @@ Still, the servo `LACC200610` provided by Osoyoo is jittering when the wheels ar
 # Connect the color sensor
 
 ![IMG_8115](https://user-images.githubusercontent.com/11695651/229270982-c6d02f3a-db68-4b3a-a110-0910c88de84a.JPG)
-Figure 4: Photo of the TCS34725
+Figure 4: TCS34725 mounted on two 40 mm pillars between the front wheel motors
