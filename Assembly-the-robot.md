@@ -28,6 +28,12 @@ Still, the servo `LACC200610` provided by Osoyoo is jittering when the wheels ar
 
 # Connect the color sensor
 
+Use the "long" two-hole version of the TCS34725. It has two LEDs, and the holes miraculously match holes on the robot platform (Figure 5).
+Wire it to the Arduino MEGA according to Table 1. 
+Use PINs 20 and 21 for SDA and SLC because the other SDA and SLC PINs are used for the IMU. They are the same. 
+For the power line, I used the 3v yellow PINs on the Wifi Shield. 
+Alternatively, the Vin PIN can be connected to 5v.
+
 ![IMG_8115](https://user-images.githubusercontent.com/11695651/229270982-c6d02f3a-db68-4b3a-a110-0910c88de84a.JPG)
 Figure 4: TCS34725 mounted on two 40 mm pillars between the front wheel motors
 
@@ -39,8 +45,8 @@ Table 1: PIN connection
 |---|---|---|
 |3.3v|3v| On the Wifi Shield, yellow slots|
 |GND|GND| On the Wifi Shield, black|
-|SDA|SDA 20| We used the ther SDA pin for the IMO, they are the same|
-|SCL|SCL 21||
+|SDA|SDA 20| |
+|SCL|SCL 21| |
 |LED|53|Digital output|
 
 More information on the [TCS34725 adafruit webpage](https://learn.adafruit.com/adafruit-color-sensors/overview).
