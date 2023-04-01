@@ -41,7 +41,7 @@ Figure 4: TCS34725 mounted on two 40 mm pillars between the front wheel motors
 Figure 5: TCS34725 to Arduino MEGA wiring
 
 Table 1: PIN connection
-|TCS34725 |MEGA ||
+|TCS34725 |MEGA2560 ||
 |---|---|---|
 |3.3v|3v| On the Wifi Shield, yellow slots|
 |GND|GND| On the Wifi Shield, black|
