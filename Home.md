@@ -72,7 +72,7 @@ You need to find the offset values to calibrate the compass. I ran the demo file
 https://github.com/jarzebski/Arduino-HMC5883L/tree/master/HMC5883L_calibrate_MPU6050
 and analyzed the logs in the console until I could find the right calibration values. 
 And then set the offset in `robot_define.h`.
-In my case, line 54:
+In my case:
 
 ```
 #define COMPASS_X_OFFSET 1100
