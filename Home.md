@@ -20,7 +20,7 @@ If, like me, you are using Pycharm as your Arduino editor, in the Arduino IDE pr
 # Install the Arduino libraries
 
 
-Follow the [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) To install the libraries needed by the regular Osoyoo Robot:  
+Follow the [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) to install the libraries needed by the regular Osoyoo Robot:  
 
 |Library| Comment | Source |
 |---|---|---|
