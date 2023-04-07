@@ -27,9 +27,11 @@ Figure 1: The libraries in the Arduino folder
 
 The [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) will walk you through the installation of the libraries:  
 
-1. Servo (Installed by default)
-2. HC-SR04
-3. WifiEsp-master ([Lesson 5](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robot-car-kit-v1-lesson-5-wifi-control-robot-car/)  : [WiFiEsp-master.zip](https://osoyoo.com/driver/mecanum_metal_chassis/for_mega2560/WiFiEsp-master.zip))
+|Library| |
+|---|---|
+|Servo  | (Installed by default)|
+|HC-SR04| The ultrasonic telemeter|
+|WifiEsp-master| ([Lesson 5](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robot-car-kit-v1-lesson-5-wifi-control-robot-car/)  : [WiFiEsp-master.zip](https://osoyoo.com/driver/mecanum_metal_chassis/for_mega2560/WiFiEsp-master.zip))|
 
 ## MPU6050 
 
