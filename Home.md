@@ -19,8 +19,7 @@ If, like me, you are using Pycharm as your Arduino editor, in the Arduino IDE pr
 
 # Install the Arduino libraries
 
-
-Follow the [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) to install the libraries needed by the regular Osoyoo Robot:  
+This project uses the following libraries: 
 
 |Library| Comment | Source |
 |---|---|---|
@@ -30,6 +29,9 @@ Follow the [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-dire
 |Arduino_JSON | JSON  | Found in Arduino IDE Libraries menu |
 |MPU6050 | Inertial Measurement Unit | Included in our project repository |
 |MMC5883 | Compass |  Included in our project repository |
+
+Follow the [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) to install the libraries needed by the regular Osoyoo Robot:  
+
 
 ## MPU6050 
 
