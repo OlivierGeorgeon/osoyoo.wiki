@@ -37,7 +37,7 @@ Follow the [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-dire
 
 ### MPU6050 
 
-We used the MPU6050 library by Korneliusz Jarzebski. Download the `MPU6050.h` and `MPU6050.cpp` from https://github.com/jarzebski/Arduino-MPU6050 and place them in your `arduino/library/MPU6050` folder (Figure 1).
+I adapted the [MPU6050 library by Korneliusz Jarzebski](https://github.com/jarzebski/Arduino-MPU6050 and place them in your `arduino/library/MPU6050). 
 
 I had to add a timeout to avoid freezing the main loop if the MPU6050 is not responding. This seems to happen because of noise caused by the motors. 
 In file MPU6050.cpp, add this line after Wire.begin() in line 38 (documentation [here](https://github.com/arduino/ArduinoCore-avr/blob/master/libraries/Wire/src/Wire.cpp#L90)): 
