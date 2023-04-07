@@ -81,7 +81,7 @@ In my case, line 54:
 
 ### MMC5883L
 
-This library handles the compass chip Duinotech MMC5883L implemented in some of the GY-86 imu cards. 
+This library handles the compass chip Duinotech MMC5883L implemented in some of imu cards. 
 I followed the [article by David Such](https://reefwing.medium.com/connecting-the-duinotech-3-axis-compass-to-an-arduino-b13c28d7d936) that lists the different compass chips. 
 I adapted this library from [his repo](https://github.com/Reefwing-Software/MMC5883MA-Arduino-Library). 
 I found the following calibration values:
