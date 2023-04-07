@@ -26,7 +26,7 @@ This project uses the following libraries:
 |Servo  |   | Installed by default|
 |HC-SR04| Ultrasonic telemeter| Regular Osoyoo robot|
 |WifiEsp-master| ([Lesson 5](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robot-car-kit-v1-lesson-5-wifi-control-robot-car/)  : [WiFiEsp-master.zip](https://osoyoo.com/driver/mecanum_metal_chassis/for_mega2560/WiFiEsp-master.zip))| Regular Osoyoo robot|
-|Arduino_JSON | JSON  | Found in Arduino IDE Libraries menu |
+|Arduino_JSON | JSON  | Arduino IDE Libraries menu |
 |MPU6050 | Inertial Measurement Unit | Included in our project repository |
 |MMC5883 | Compass |  Included in our project repository |
 
