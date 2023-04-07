@@ -21,12 +21,12 @@ If, like me, you are using Pycharm as your Arduino editor, in the Arduino IDE pr
 
 This project uses the following libraries: 
 
-|Library| Function | Source |
+|Library| Function | Where to find it |
 |---|---|---|
 |Servo  |   | Installed by default|
 |HC-SR04| Ultrasonic telemeter| Regular Osoyoo robot|
 |WifiEsp-master| Wifi Shield | Regular Osoyoo robot ([Lesson 5](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robot-car-kit-v1-lesson-5-wifi-control-robot-car/)  : [WiFiEsp-master.zip](https://osoyoo.com/driver/mecanum_metal_chassis/for_mega2560/WiFiEsp-master.zip))|
-|Arduino_JSON | JSON  | Arduino IDE Library menu |
+|Arduino_JSON | JSON  | Arduino IDE Library manager|
 |MPU6050 | Inertial Measurement Unit | Included in our project repository |
 |MMC5883 | Compass |  Included in our project repository |
 |HLC5883L | Compass | [jarzebski github](https://github.com/jarzebski/Arduino-HMC5883L) |
