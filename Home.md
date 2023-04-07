@@ -65,19 +65,25 @@ Don't mistake it with the library `ArduinoJSON` by Benoit Blanchon.
 
 ### HMC5883L
 
-This library handles the compass chip HMC5883L implemented in some of the GY-86 imu Cards,
+This library handles the compass chip HMC5883L implemented in some of the GY-86 imu cards,
 It is available at https://github.com/jarzebski/Arduino-HMC5883L.
 
 You need to find the offset values to calibrate the compass. I ran the demo file 
 https://github.com/jarzebski/Arduino-HMC5883L/tree/master/HMC5883L_calibrate_MPU6050
-and analized the logs in the console until I could find the right calibration values. 
+and analyzed the logs in the console until I could find the right calibration values. 
 And then set the offset in `robot_define.h`.
 In my case, line 54:
 
 ```
-#define COMPASS_X_OFFSET 1100  // 1005  //  1020,  1060
-#define COMPASS_Y_OFFSET -1300  // -1247 // -1300, -1290
+#define COMPASS_X_OFFSET 1100
+#define COMPASS_Y_OFFSET -1300
 ```
+
+### MMC5883L
+
+This library handles the compass chip Duinotech MMC5883L implemented in some of the GY-86 imu cards. 
+An [article by David Such](https://reefwing.medium.com/connecting-the-duinotech-3-axis-compass-to-an-arduino-b13c28d7d936). Lists the different compass chips. 
+I adapted this library from [his repo](https://github.com/Reefwing-Software/MMC5883MA-Arduino-Library)
 
 # Local parameters
 
