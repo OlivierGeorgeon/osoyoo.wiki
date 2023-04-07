@@ -19,19 +19,18 @@ If, like me, you are using Pycharm as your Arduino editor, in the Arduino IDE pr
 
 # Install the Arduino libraries
 
-![Librairies arduino2](https://user-images.githubusercontent.com/11695651/151774980-e8ebc2b9-4618-4515-8b5a-862e3631c69c.PNG)
 
-Figure 1: The libraries in the Arduino folder
+Follow the [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) To install the libraries needed by the regular Osoyoo Robot:  
 
-## The libraries recommended by Osoyoo
+|Library| Comment | Source |
+|---|---|---|
+|Servo  |   | Installed by default|
+|HC-SR04| The ultrasonic telemeter| Regular Osoyoo robot|
+|WifiEsp-master| ([Lesson 5](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robot-car-kit-v1-lesson-5-wifi-control-robot-car/)  : [WiFiEsp-master.zip](https://osoyoo.com/driver/mecanum_metal_chassis/for_mega2560/WiFiEsp-master.zip))| Regular Osoyoo robot|
+|Arduino_JSON | Json functions | Found in Arduino IDE Libraries menu |
 
-The [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) will walk you through the installation of the libraries:  
-
-|Library| |
-|---|---|
-|Servo  | (Installed by default)|
-|HC-SR04| The ultrasonic telemeter|
-|WifiEsp-master| ([Lesson 5](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robot-car-kit-v1-lesson-5-wifi-control-robot-car/)  : [WiFiEsp-master.zip](https://osoyoo.com/driver/mecanum_metal_chassis/for_mega2560/WiFiEsp-master.zip))|
+|MPU6050 | Inertial Measurement Unit | Included in our project repository |
+|MMC5883 | Compass |  Included in our project repository |
 
 ## MPU6050 
 
