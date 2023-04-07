@@ -29,6 +29,7 @@ This project uses the following libraries:
 |Arduino_JSON | JSON  | Arduino IDE Library menu |
 |MPU6050 | Inertial Measurement Unit | Included in our project repository |
 |MMC5883 | Compass |  Included in our project repository |
+|HLC5883L | Compass | [Source](from https://github.com/jarzebski/Arduino-HMC5883L) |
 
 Follow the [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) to install the libraries needed by the regular Osoyoo Robot:  
 
