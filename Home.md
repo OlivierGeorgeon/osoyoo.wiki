@@ -21,7 +21,7 @@ If, like me, you are using Pycharm as your Arduino editor, in the Arduino IDE pr
 
 This project uses the following libraries: 
 
-|Library| Comment | Source |
+|Library| Function | Source |
 |---|---|---|
 |Servo  |   | Installed by default|
 |HC-SR04| Ultrasonic telemeter| Regular Osoyoo robot|
