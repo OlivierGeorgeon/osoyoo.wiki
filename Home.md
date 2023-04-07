@@ -33,12 +33,11 @@ This project uses the following libraries:
 
 Follow the [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) to install the libraries needed by the regular Osoyoo Robot:  
 
+## Information about these libraries
 
-## MPU6050 
+### MPU6050 
 
-It is not necessary to install this library since we included it in the folder `autocat_enacter/src/lib`.
-
-For your information, we used the MPU6050 library by Korneliusz Jarzebski. Download the `MPU6050.h` and `MPU6050.cpp` from https://github.com/jarzebski/Arduino-MPU6050 and place them in your `arduino/library/MPU6050` folder (Figure 1).
+We used the MPU6050 library by Korneliusz Jarzebski. Download the `MPU6050.h` and `MPU6050.cpp` from https://github.com/jarzebski/Arduino-MPU6050 and place them in your `arduino/library/MPU6050` folder (Figure 1).
 
 I had to add a timeout to avoid freezing the main loop if the MPU6050 is not responding. This seems to happen because of noise caused by the motors. 
 In file MPU6050.cpp, add this line after Wire.begin() in line 38 (documentation [here](https://github.com/arduino/ArduinoCore-avr/blob/master/libraries/Wire/src/Wire.cpp#L90)): 
@@ -57,14 +56,14 @@ It is provided in the [arduino-kits-support-files](https://www.elegoo.com/pages/
 [Mega_2560_The_Most_Complete_Starter_Kit](http://69.195.111.207/tutorial-download/?t=Mega_2560_The_Most_Complete_Starter_Kit) contains the whole pedagogical material, including the electronic wiring diagram. 
 
 
-## Arduino_JSON
+### Arduino_JSON
 
 Install Arduino_JSON by Arduino from the library manager:
 ![Install_Arduino_json](https://user-images.githubusercontent.com/11695651/125329184-7891c600-e345-11eb-857b-185678f818ce.PNG)
 
 Don't mistake it with the library `ArduinoJSON` by Benoit Blanchon.
 
-## HMC5883L
+### HMC5883L
 
 To use the Compass on the card GY-86,
 install the library HMC5883L  from https://github.com/jarzebski/Arduino-HMC5883L.
