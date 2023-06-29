@@ -77,5 +77,5 @@ The `impact` outcome is triggered when `max_x_acc < ACCELERATION_X_BLOCK_THRESHO
 The `impact` outcome is triggered when `min_x_acc > -ACCELERATION_X_BLOCK_THRESHOLD` during the initial 100 milliseconds.
 * In `Robot_define.h` increase `ACCELERATION_X_BLOCK_THRESHOLD` if the `impact` outcome is triggered when the robot is not blocked by an obstacle. Decrease it if the `impact` outcome is not triggered when the robot is blocked by an obstacle.
 
-Proceed similarly for the accelerometer y bloc threshold.
+Proceed similarly for the accelerometer y block threshold.
 Download the Arduino code to the robot.
