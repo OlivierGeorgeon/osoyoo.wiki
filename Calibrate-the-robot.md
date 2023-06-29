@@ -45,9 +45,9 @@ To calibrate the accelerometer x block threshold:
 * Place the robot against an obstacle.
 * Remote control the robot to try to move forward
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `received` string. 
-* When the robot bumps into an obstacle while moving forward, the strong deceleration causes `min_x_acc` to have a high negative value. 
-The `impact` outcome is triggered when `min_x_acc < -ACCELERATION_X_IMPACT_THRESHOLD`.
-* When the robot bumps into an obstacle while moving backward, the strong deceleration causes `max_x_acc` to have a high positive value. 
-The `impact` outcome is triggered when `max_x_acc < ACCELERATION_X_IMPACT_THRESHOLD`.
-* In `Robot_define.h` increase `ACCELERATION_X_IMPACT_THRESHOLD` if the `impact` outcome is triggered when there is no impact. Decrease it if the `impact` outcome is not triggered when there is an impact.
+* When the robot tries to move forward but is blocked by an obstacle, the x acceleration will remain low. 
+The `impact` outcome is triggered when `max_x_acc < ACCELERATION_X_BLOCK_THRESHOLD` during the initial 100 milliseconds.
+* When the robot tries to move backward but is blocked by an obstacle, the x acceleration will remain in a low negative value. 
+The `impact` outcome is triggered when `min_x_acc > -ACCELERATION_X_BLOCK_THRESHOLD` during the initial 100 milliseconds.
+* In `Robot_define.h` increase `ACCELERATION_X_BLOCK_THRESHOLD` if the `impact` outcome is triggered when the robot is not blocked by an obstacle. Decrease it if the `impact` outcome is not triggered when the robot is blocked by an obstacle.
 
