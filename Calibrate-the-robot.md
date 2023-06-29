@@ -14,3 +14,10 @@ To calibrate the compass:
 * Add `x` to `COMPASS_X_OFFSET` and `y` to `COMPASS_Y_OFFSET` in `Robot_define.h`.
 * Download the arduino code to the robot.  
 
+# Calibrate the linear accelerometer
+
+To calibrate the linear accelerometer offset
+* Place the robot "on ramps" so that the wheels don't touch the floor and the robot won't move. Make sure it his horizontal to prevent the gravitational acceleration to affect the x and y acceleration.
+* 
+
+
