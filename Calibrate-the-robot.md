@@ -31,7 +31,7 @@ Proceed similarly to calibrate the linear accelerometer `y offset`.
 The accelerometer x impact threshold is the threshold of deceleration beyond which an impact event is triggered. 
 To calibrate this threshold:
 * Remote control the robot to move forward and backward and to bump into an obstacle
-* In the terminal, find the `max_x_acc` and `min_x_acc` in the `received` string. 
+* In the terminal, find the `max_x_acc` and `min_x_acc` in the `received` string. The `min_x_acc` should be negative and corresponds to a maximum backwards acceleration. 
 * When the robot bumps into an obstacle while moving forward, the strong deceleration causes `min_x_acc` to have a high negative value. 
 The `impact` outcome is triggered when `min_x_acc < -ACCELERATION_X_IMPACT_THRESHOLD`.
 * When the robot bumps into an obstacle while moving backward, the strong deceleration causes `max_x_acc` to have a high positive value. 
@@ -48,7 +48,7 @@ The accelerometer x block threshold is the threshold beneath which the impact ev
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `received` string. 
 * When the robot tries to move forward but is blocked by an obstacle, the x acceleration will remain low. 
 The `impact` outcome is triggered when `max_x_acc < ACCELERATION_X_BLOCK_THRESHOLD` during the initial 100 milliseconds.
-* When the robot tries to move backward but is blocked by an obstacle, the x acceleration will remain in a low negative value. 
+* When the robot tries to move backward but is blocked by an obstacle, the x acceleration will remain at a low negative value. 
 The `impact` outcome is triggered when `min_x_acc > -ACCELERATION_X_BLOCK_THRESHOLD` during the initial 100 milliseconds.
 * In `Robot_define.h` increase `ACCELERATION_X_BLOCK_THRESHOLD` if the `impact` outcome is triggered when the robot is not blocked by an obstacle. Decrease it if the `impact` outcome is not triggered when the robot is blocked by an obstacle.
 
