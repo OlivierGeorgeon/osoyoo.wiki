@@ -5,7 +5,7 @@ As the robot turns, these points draw a circle around the robot.
 
 ![Compass_calibration](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/4943a549-4329-45af-a5a9-232f00847d4c)
 
-_Figure 1: Body Memory View. Large blue squares forming a circle: estimated positions of the south on each step. Small blue squares at the bottom:_
+_Figure 1: Body Memory View. Large blue squares forming a circle: estimated positions of the south on each step relative to the robot's orientation. Small blue squares at the bottom: estimated positions of the south on each step in absolute position._
 
 To calibrate the compass: 
 * Turn on the robot. Make it turn at least 8 times of 45° to see the circle of compass points in the Body Memory Window. 
