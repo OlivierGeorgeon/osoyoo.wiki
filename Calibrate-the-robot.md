@@ -34,7 +34,7 @@ To calibrate the accelerometer x impact threshold:
 * When the robot bumps into an obstacle while moving forward, the strong deceleration causes `min_x_acc` to have a high negative value. 
 The `impact` outcome is triggered when `min_x_acc < -ACCELERATION_X_IMPACT_THRESHOLD`.
 * When the robot bumps into an obstacle while moving backward, the strong deceleration causes `max_x_acc` to have a high positive value. 
-The `impact` outcome is triggered when `max_x_acc < ACCELERATION_X_IMPACT_THRESHOLD`.
+The `impact` outcome is triggered when `max_x_acc > ACCELERATION_X_IMPACT_THRESHOLD`.
 * In `Robot_define.h` increase `ACCELERATION_X_IMPACT_THRESHOLD` if the `impact` outcome is triggered when there is no impact. Decrease it if the `impact` outcome is not triggered when there is an impact.
 
 Proceed similarly for the y impact threshold.
