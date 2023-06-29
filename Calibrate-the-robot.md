@@ -45,6 +45,7 @@ The `min_x_acc` should be negative and corresponds to a maximum backwards accele
 For example, with the values obtained in Figure 2, the value `(-46-66)/2=-56` must be added to `ACCELERATION_X_OFFSET`.
 Compute the average over several steps. 
 Try to obtain an offset value error better than +/-30.
+* Download the Arduino code to the robot.
 
 Proceed similarly to calibrate the linear accelerometer `y offset`.
 
@@ -54,6 +55,7 @@ The accelerometer x impact threshold is the threshold of deceleration beyond whi
 To calibrate this threshold:
 * Remote control the robot to move forward and backward and to bump into an obstacle
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
+Now these values incorporate the offset defined previously.
 * When the robot bumps into an obstacle while moving forward, the strong deceleration causes `min_x_acc` to have a high negative value. 
 The `impact` outcome is triggered when `min_x_acc < -ACCELERATION_X_IMPACT_THRESHOLD`.
 * When the robot bumps into an obstacle while moving backward, the strong deceleration causes `max_x_acc` to have a high positive value. 
