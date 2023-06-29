@@ -18,7 +18,8 @@ To calibrate the compass:
 # Calibrate the linear accelerometer
 
 The linear accelerometer is used to detect impacts on obstacles. 
-Figure 2 shows the `Outcome` string that the PC received from the robot. The non-nul `impact` field indicates that an impact was detected by the robot.
+Figure 2 shows an example `Outcome` string received by the PC from the robot. 
+The non-nul `impact` field indicates that an impact was detected by the robot.
 
 ![Figure_console_outcome](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/237de0cf-c9bc-4d4c-b75c-5e86f7fe4299)
 
