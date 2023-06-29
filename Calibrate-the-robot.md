@@ -22,6 +22,7 @@ To calibrate the linear accelerometer `x offset`:
 * Place the robot "on ramps" so that the wheels don't touch the floor and the robot won't move. Make sure it is horizontal to prevent the gravitational acceleration to affect the x acceleration.
 * Remote control the robot to make it move forward and backward several times. The robot may stop immediately because it believes that it is blocked by an obstacle. 
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `received` string. 
+The `min_x_acc` should be negative and corresponds to a maximum backwards acceleration. 
 * Add `(max_x_acc + min_x_acc)/2` to `ACCELERATION_X_OFFSET` in `Robot_define.h`. Compute the average over several times. Try to obtain an offset value error better than +/-30.
 
 Proceed similarly to calibrate the linear accelerometer `y offset`.
@@ -31,7 +32,7 @@ Proceed similarly to calibrate the linear accelerometer `y offset`.
 The accelerometer x impact threshold is the threshold of deceleration beyond which an impact event is triggered. 
 To calibrate this threshold:
 * Remote control the robot to move forward and backward and to bump into an obstacle
-* In the terminal, find the `max_x_acc` and `min_x_acc` in the `received` string. The `min_x_acc` should be negative and corresponds to a maximum backwards acceleration. 
+* In the terminal, find the `max_x_acc` and `min_x_acc` in the `received` string. 
 * When the robot bumps into an obstacle while moving forward, the strong deceleration causes `min_x_acc` to have a high negative value. 
 The `impact` outcome is triggered when `min_x_acc < -ACCELERATION_X_IMPACT_THRESHOLD`.
 * When the robot bumps into an obstacle while moving backward, the strong deceleration causes `max_x_acc` to have a high positive value. 
