@@ -28,7 +28,8 @@ Proceed similarly to calibrate the linear accelerometer `y offset`.
 
 ## Calibrate the impact threshold
 
-To calibrate the accelerometer x impact threshold:
+The accelerometer x impact threshold is the threshold of deceleration above which an impact event is triggered. 
+To calibrate this threshold:
 * Remote control the robot to move forward and backward and to bump into an obstacle
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `received` string. 
 * When the robot bumps into an obstacle while moving forward, the strong deceleration causes `min_x_acc` to have a high negative value. 
