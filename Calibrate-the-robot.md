@@ -8,7 +8,8 @@ As the robot turns, these points draw a circle around the robot.
 _Figure 1: Body Memory View._
 
 To calibrate the compass: 
+* Turn on the robot. Make it turn at least 8 times of 45° to see the circle of compass points in the Body Memory Window. 
 * Select the Body Memory window and press key `O`. 
-* Check the message `Compass offset adjusted by (x, y)` at the bottom of the window.  
+** This will center the circle of compass points and display the message `Compass offset adjusted by (x, y)` at the bottom of the window.  
 * Add `x` to `COMPASS_X_OFFSET` and `y` to `COMPASS_Y_OFFSET` in `Robot_define.h` or in `RobotDefine.py`.  
 
