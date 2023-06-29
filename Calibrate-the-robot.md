@@ -9,15 +9,18 @@ The small blue squares are compass points in an absolute position. The closest t
 _Figure 1: Body Memory View. Large blue squares forming a circle: estimated positions of the south on each step relative to the robot's orientation. Small blue squares at the bottom: estimated positions of the south on each step in absolute position._
 
 To calibrate the compass: 
-* Turn on the robot. Make it turn at least 8 times of 45° to see the circle of compass points in the Body Memory Window. 
+* Turn on the robot. Remote control the robot to make it turn at least 8 times of 45° to see the circle of compass points in the Body Memory Window. 
 * Select the Body Memory window and press key `O`. This will center the circle of compass points and display the message `Compass offset adjusted by (x, y)` at the bottom of the window.  
 * Add `x` to `COMPASS_X_OFFSET` and `y` to `COMPASS_Y_OFFSET` in `Robot_define.h`.
 * Download the arduino code to the robot.  
 
 # Calibrate the linear accelerometer
 
-To calibrate the linear accelerometer offset
-* Place the robot "on ramps" so that the wheels don't touch the floor and the robot won't move. Make sure it his horizontal to prevent the gravitational acceleration to affect the x and y acceleration.
-* 
+To calibrate the linear accelerometer `x` offset:
+* Place the robot "on ramps" so that the wheels don't touch the floor and the robot won't move. Make sure it his horizontal to prevent the gravitational acceleration to affect the x acceleration.
+* Remote control the robot to make it move forward and backward several times. The robot may stop immediately because it believes that it is blocked by an obstacle. 
+* In the terminal, read the `max_x_acc` and `min_x_acc` in the `received` string. 
+* Add `(max_x_acc` + `min_x_acc`)/2' to ACCELERATION_X_OFFSET in `Robot_define.h`. 
 
+Proceed similarly to calibrate the linear accelerometer `y` offset.
 
