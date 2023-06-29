@@ -16,11 +16,11 @@ To calibrate the compass:
 
 # Calibrate the linear accelerometer
 
-To calibrate the linear accelerometer `x` offset:
+To calibrate the linear accelerometer `x offset`:
 * Place the robot "on ramps" so that the wheels don't touch the floor and the robot won't move. Make sure it his horizontal to prevent the gravitational acceleration to affect the x acceleration.
 * Remote control the robot to make it move forward and backward several times. The robot may stop immediately because it believes that it is blocked by an obstacle. 
 * In the terminal, read the `max_x_acc` and `min_x_acc` in the `received` string. 
-* Add `(max_x_acc` + `min_x_acc`)/2' to ACCELERATION_X_OFFSET in `Robot_define.h`. 
+* Add `(max_x_acc` + min_x_acc)/2` to `ACCELERATION_X_OFFSET` in `Robot_define.h`. 
 
-Proceed similarly to calibrate the linear accelerometer `y` offset.
+Proceed similarly to calibrate the linear accelerometer `y offset`.
 
