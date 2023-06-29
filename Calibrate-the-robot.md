@@ -46,7 +46,8 @@ For example, with the values obtained in Figure 2, the value `(-46-66)/2=-56` mu
 Compute the average over several steps. 
 Try to obtain an offset value error better than +/-30.
 
-Proceed similarly to calibrate the linear accelerometer `y offset`, and then download the Arduino code to the robot.
+Proceed similarly to calibrate the linear accelerometer `y offset`. 
+Download the Arduino code to the robot.
 
 ## Calibrate the impact threshold
 
@@ -62,6 +63,7 @@ The `impact` outcome is triggered when `max_x_acc > ACCELERATION_X_IMPACT_THRESH
 * In `Robot_define.h` increase `ACCELERATION_X_IMPACT_THRESHOLD` if the `impact` outcome is triggered when there is no impact. Decrease it if the `impact` outcome is not triggered when there is an impact.
 
 Proceed similarly for the accelerometer y impact threshold.
+Download the Arduino code to the robot.
 
 ## Calibrate the accelerometer x block threshold
 
@@ -76,3 +78,4 @@ The `impact` outcome is triggered when `min_x_acc > -ACCELERATION_X_BLOCK_THRESH
 * In `Robot_define.h` increase `ACCELERATION_X_BLOCK_THRESHOLD` if the `impact` outcome is triggered when the robot is not blocked by an obstacle. Decrease it if the `impact` outcome is not triggered when the robot is blocked by an obstacle.
 
 Proceed similarly for the accelerometer y bloc threshold.
+Download the Arduino code to the robot.
