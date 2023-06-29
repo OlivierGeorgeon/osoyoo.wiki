@@ -1,6 +1,6 @@
 # Calibrate the compass
 
-The Body Memory Window (Figure 1) shows the compass points representing where the robot believes the south is on each step. 
+The Body Memory Window (Figure 1) shows the compass points representing where the robot believed the south was on each step. 
 Large blue squares are compass points relative to the robot's orientation. 
 As the robot turns around, they draw a circle around the robot. The better this circle is centered on the robot, the better the compass is calibrated. 
 Small blue squares are compass points in an absolute position. The closest they are to each other, the better the compass and the gyroscope are calibrated.
