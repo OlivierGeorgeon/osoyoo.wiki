@@ -54,7 +54,7 @@ Download the Arduino code to the robot.
 The accelerometer x impact threshold is the threshold of deceleration beyond which an impact outcome is triggered. 
 To calibrate this threshold:
 * Remote control the robot to move forward and backward and to bump into an obstacle.
-* In the terminal, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
+* In the Terminal window, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
 Now these values incorporate the offset defined previously.
 * When the robot bumps into an obstacle while moving forward, the strong deceleration causes `min_x_acc` to have a high negative value. 
 The `impact` outcome is triggered when `min_x_acc < -ACCELERATION_X_IMPACT_THRESHOLD`.
@@ -70,7 +70,7 @@ Download the Arduino code to the robot.
 The accelerometer x block threshold is the threshold beneath which the impact outcome is triggered if the robot cannot accelerate because it is blocked by an obstacle. To calibrate this threshold:
 * Place the robot against an obstacle.
 * Remote control the robot to try to move forward.
-* In the terminal, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
+* In the Terminal window, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
 * When the robot tries to move forward but is blocked by an obstacle, the x acceleration will remain low. 
 The `impact` outcome is triggered when `max_x_acc < ACCELERATION_X_BLOCK_THRESHOLD` during the initial 100 milliseconds.
 * When the robot tries to move backward but is blocked by an obstacle, the x acceleration will remain at a low negative value. 
