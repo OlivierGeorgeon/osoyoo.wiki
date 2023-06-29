@@ -72,4 +72,4 @@ Proceed similarly for the accelerometer y bloc threshold.
 The file `Robot_define.h` contains a parameter `GYRO_COEF` used to scale the gyroscope measure. 
 Good news, the value `1` seems to work for all robots!
 
-The terminal displays a `Average delta compass-yaw` value that indicates the average difference between the azimuth measured by the compass and the azimuth estimated by adding the yaw to the previous azimuth over the last 10 steps. Figure 2 shows a value of 1.75 degrees which fine for us.
+The terminal displays a `Average delta compass-yaw` value that indicates the average difference between the azimuth measured by the compass and the azimuth estimated by adding the yaw to the previous azimuth over the last 10 steps. Figure 2 shows a value of `-1.45` degrees which fine for us.
