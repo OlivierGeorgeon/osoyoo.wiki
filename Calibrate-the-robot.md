@@ -45,9 +45,8 @@ The `min_x_acc` should be negative and corresponds to a maximum backwards accele
 For example, with the values obtained in Figure 2, the value `(-46-66)/2=-56` must be added to `ACCELERATION_X_OFFSET`.
 Compute the average over several steps. 
 Try to obtain an offset value error better than +/-30.
-* Download the Arduino code to the robot.
 
-Proceed similarly to calibrate the linear accelerometer `y offset`.
+Proceed similarly to calibrate the linear accelerometer `y offset`, and then download the Arduino code to the robot.
 
 ## Calibrate the impact threshold
 
