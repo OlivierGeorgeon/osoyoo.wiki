@@ -26,7 +26,7 @@ On average, we observe a difference on the order of 1 or 2 degrees, which is fin
 
 # Calibrate the linear accelerometer
 
-The linear accelerometer is used to detect impacts with obstacles. 
+We use the linear accelerometer to detect impacts with obstacles. 
 Figure 2 shows an example `Outcome` string received by the PC from the robot. 
 The non-nul `impact` field indicates that the robot detected an impact.
 
