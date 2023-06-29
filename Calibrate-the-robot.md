@@ -42,7 +42,7 @@ Proceed similarly for the y impact threshold.
 
 ## Calibrate the accelerometer x block threshold
 
-To calibrate the accelerometer x block threshold:
+The accelerometer x block threshold is the threshold beneath which the impact event is triggered if the robot cannot accelerate because it is blocked by an obstacle. To calibrate this threshold:
 * Place the robot against an obstacle.
 * Remote control the robot to try to move forward
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `received` string. 
