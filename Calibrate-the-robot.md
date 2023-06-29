@@ -55,7 +55,7 @@ Proceed similarly for the accelerometer y impact threshold.
 
 ## Calibrate the accelerometer x block threshold
 
-The accelerometer x block threshold is the threshold beneath which the impact event is triggered if the robot cannot accelerate because it is blocked by an obstacle. To calibrate this threshold:
+The accelerometer x block threshold is the threshold beneath which the impact outcome is triggered if the robot cannot accelerate because it is blocked by an obstacle. To calibrate this threshold:
 * Place the robot against an obstacle.
 * Remote control the robot to try to move forward
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
@@ -66,3 +66,7 @@ The `impact` outcome is triggered when `min_x_acc > -ACCELERATION_X_BLOCK_THRESH
 * In `Robot_define.h` increase `ACCELERATION_X_BLOCK_THRESHOLD` if the `impact` outcome is triggered when the robot is not blocked by an obstacle. Decrease it if the `impact` outcome is not triggered when the robot is blocked by an obstacle.
 
 Proceed similarly for the accelerometer y bloc threshold.
+
+# Calibrate the gyroscope
+
+
