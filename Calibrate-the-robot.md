@@ -69,4 +69,6 @@ Proceed similarly for the accelerometer y bloc threshold.
 
 # Calibrate the gyroscope
 
+The faile `Robot_define.h` contains a parameter `GYRO_COEF` used to scale the gyroscope measure. 
+Good news, the value `1` seems to work for all robots!
 
