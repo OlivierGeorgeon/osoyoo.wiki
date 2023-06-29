@@ -13,7 +13,7 @@ To calibrate the compass:
 * Remote control the robot to make it turn at least 8 times of 45° to see the circle of compass points in the Body Memory Window. 
 * Select the Body Memory window and press key `O`. This will center the circle of compass points and display the message `Compass offset adjusted by (x, y)` at the bottom of the window.  
 * Add `x` to `COMPASS_X_OFFSET` and `y` to `COMPASS_Y_OFFSET` in `Robot_define.h`.
-* Download the arduino code to the robot and re launch the PC application.
+* Download the arduino code to the robot and relaunch the PC application.
 
 # Check the gyroscope calibration
 
