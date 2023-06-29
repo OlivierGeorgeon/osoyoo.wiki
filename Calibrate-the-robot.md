@@ -33,8 +33,9 @@ To calibrate the linear accelerometer `x offset`:
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
 The `min_x_acc` should be negative and corresponds to a maximum backwards acceleration. 
 * Add `(max_x_acc + min_x_acc)/2` to `ACCELERATION_X_OFFSET` in `Robot_define.h`. 
-For example, with the values obtained in Figure 2, the value `(-26-46)/2=` must be added to `ACCELERATION_X_OFFSET`.
-Compute the average over several steps. Try to obtain an offset value error better than +/-30.
+For example, with the values obtained in Figure 2, the value `(-46-66)/2=-56` must be added to `ACCELERATION_X_OFFSET`.
+Compute the average over several steps. 
+Try to obtain an offset value error better than +/-30.
 
 Proceed similarly to calibrate the linear accelerometer `y offset`.
 
