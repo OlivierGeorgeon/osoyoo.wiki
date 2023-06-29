@@ -15,6 +15,15 @@ To calibrate the compass:
 * Add `x` to `COMPASS_X_OFFSET` and `y` to `COMPASS_Y_OFFSET` in `Robot_define.h`.
 * Download the arduino code to the robot and re launch the PC application.
 
+# Check the gyroscope calibration
+
+The file `Robot_define.h` contains a parameter `GYRO_COEF` used to scale the gyroscope measure. 
+Good news: the value `1` seems to work for all robots, no need to calibrate!
+
+The PC computes the azimuth of the robot as the average between (1) the azimuth measured by the compass and (2) the estimated azimuth obtained by adding the yaw to the previous azimuth. 
+The Body Memory window displays the delta between these two values. 
+On average, we observe a difference on the order of 1 or 2 degrees, which is fine.  
+
 # Calibrate the linear accelerometer
 
 The linear accelerometer is used to detect impacts with obstacles. 
@@ -66,10 +75,3 @@ The `impact` outcome is triggered when `min_x_acc > -ACCELERATION_X_BLOCK_THRESH
 * In `Robot_define.h` increase `ACCELERATION_X_BLOCK_THRESHOLD` if the `impact` outcome is triggered when the robot is not blocked by an obstacle. Decrease it if the `impact` outcome is not triggered when the robot is blocked by an obstacle.
 
 Proceed similarly for the accelerometer y bloc threshold.
-
-# Calibrate the gyroscope
-
-The file `Robot_define.h` contains a parameter `GYRO_COEF` used to scale the gyroscope measure. 
-Good news, the value `1` seems to work for all robots!
-
-The terminal displays a `Average delta compass-yaw` value that indicates the average difference between the azimuth measured by the compass and the azimuth estimated by adding the yaw to the previous azimuth over the last 10 steps. Figure 2 shows a value of `-1.45` degrees which fine for us.
