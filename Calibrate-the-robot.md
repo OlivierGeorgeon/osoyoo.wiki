@@ -20,7 +20,7 @@ To calibrate the compass:
 The file `Robot_define.h` contains a parameter `GYRO_COEF` used to scale the gyroscope measure. 
 Good news: the value `1` seems to work for all robots, no need to calibrate!
 
-The PC computes the azimuth of the robot as the average between (1) the azimuth measured by the compass and (2) the estimated azimuth obtained by adding the yaw to the previous azimuth. 
+The PC computes the azimuth of the robot as the average between (1) the azimuth measured by the compass and (2) the estimated azimuth obtained by adding the yaw measured by the gyroscope to the previous azimuth. 
 The Body Memory window displays the delta between these two values. 
 On average, we observe a difference on the order of 1 or 2 degrees, which is fine.  
 
