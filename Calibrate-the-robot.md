@@ -37,7 +37,7 @@ _Figure 2: The Terminal window in PyCharm. The outcome string contains the field
 ## Calibrate the linear accelerometer offset
 
 To calibrate the linear accelerometer `x offset`:
-* Place the robot "on ramps" so that the wheels don't touch the floor and the robot won't move. Make sure it is horizontal to prevent the gravitational acceleration to affect the x acceleration.
+* Place the robot "on ramps" so that the wheels don't touch the floor and the robot won't move. Make sure it is horizontal to prevent the gravitational acceleration to affect the x acceleration measure.
 * Remote control the robot to make it move forward and backward several times. The robot may stop immediately because it believes that it is blocked by an obstacle. 
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
 The `min_x_acc` should be negative and corresponds to a maximum backwards acceleration. 
