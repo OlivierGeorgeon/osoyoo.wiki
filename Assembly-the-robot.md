@@ -68,4 +68,4 @@ More information on the [TCS34725 adafruit webpage](https://learn.adafruit.com/a
 Mont a common cathode rgb led as shown in Figure 5. 
 
 ![IMG_8684](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/e21755d3-1f04-483c-b324-0aba3f3e01e3)
-Figure 5: The common cathode rgb led on pins 2, 3, 5, and the cathode connected to the ground via a 10kO resistor.
+Figure 5: The common cathode rgb led on pins 2, 3, 5, and the cathode connected to the ground via a 10kΩ resistor.
