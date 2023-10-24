@@ -9,7 +9,7 @@ https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/
 We have modified some wiring from the original osoyoo robot as listed in Table 1.
 
 Table 1: Wiring modification
-|Original |modified ||
+|Original |Modified ||
 |---|---|---|
 |5|23| Rear  Right Motor direction pin 1|
 |6|25| Rear  Right Motor direction pin 2|
