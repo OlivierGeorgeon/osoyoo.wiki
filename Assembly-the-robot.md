@@ -4,6 +4,20 @@ Follow the instructions provided by OSOYOO:
 
 https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/
 
+# Modify some wiring
+
+We have modified some wiring from the original osoyoo robot as listed in Table 1.
+
+Table 1: Wiring modification
+|Original |modified ||
+|---|---|---|
+|5|23| Rear  Right Motor direction pin 1|
+|6|25| Rear  Right Motor direction pin 2|
+|13|6|Head servo pin|
+
+Pins 5 and 6 were moved to 23 and 25 because they don't need the PWM functionality. Make sure the file `Robot_define.h` is configured accordingly.
+
+Pin 13 was moved to pin 6 to avoid the head jittering when downloading the sketch. Make sure the `ROBOT_SERVO_PIN` is configured accordingly in file `Robot_define.h`.
 
 # Connect the imu card
 
@@ -20,16 +34,14 @@ Figure 2: Photo of the GY521 on the OSOYOO Robot with its pins soldered downward
 ![IMG-7160](https://user-images.githubusercontent.com/11695651/139857630-5b6ecc11-9203-4616-9dc1-58d508643d58.jpg)
 Figure 3: Photo of the GY-86 on the OSOYOO Robot with its pins soldered upwards
 
-# Connect the servo
+# Change the servo
 
-The Osoyoo wiring connects the servo to `PIN 13` but instead I moved it to `PIN 4` to avoid the head jittering when downloading the sketch. Make sure the `ROBOT_SERVO_PIN` is configured accordingly in file `Robot_define.h`.
-
-Still, the servo `LACC200610` provided by Osoyoo is jittering when the wheels are moving. I replaced it with the `SG90` servo from my Elegoo kit. (This happened to two out of our three robots)
+The servo `LACC200610` provided by Osoyoo was jittering when the wheels were moving. I replaced it with the `SG90` servo from my Elegoo kit. (This happened to two out of our three robots)
 
 # Connect the color sensor
 
 Use the "long" two-hole version of the TCS34725. It has two LEDs, and the holes miraculously match holes on the robot platform (Figure 4).
-Wire it to the Arduino MEGA according to Table 1. 
+Wire it to the Arduino MEGA according to Table 2. 
 Use PINs 20 and 21 for SDA and SCL because the other SDA and SCL PINs are used for the IMU. They are the same. 
 For the power line, I used the 3v yellow PINs on the Wifi Shield. 
 Alternatively, the VIN PIN can be connected to a 5V PIN (red).
@@ -40,7 +52,7 @@ Figure 4: TCS34725 mounted on two 40 mm pillars between the front wheel motors
 ![IMG_8111](https://user-images.githubusercontent.com/11695651/229271282-8f59b321-83d1-41a0-b1b4-20df9120ef7a.JPG)
 Figure 5: TCS34725 to Arduino MEGA wiring
 
-Table 1: PIN connection
+Table 2: PIN connection
 |TCS34725 |MEGA2560 ||
 |---|---|---|
 |3v3|3v| On the Wifi Shield, yellow slots|
