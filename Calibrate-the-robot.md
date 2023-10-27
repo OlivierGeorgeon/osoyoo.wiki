@@ -1,3 +1,8 @@
+# Calibrate the floor luminosity sensors
+
+Proceed as explained in [Lesson 3](https://osoyoo.com/2022/07/05/v2-metal-chassis-mecanum-wheel-robotic-for-arduino-mega2560-lesson3-5-point-line-tracking/).
+
+
 # Calibrate the compass
 
 The Body Memory Window (Figure 1) shows the compass points representing where the robot believed the south was at each of the last 10 steps. 
