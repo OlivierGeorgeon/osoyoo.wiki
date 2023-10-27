@@ -1,7 +1,10 @@
 # Calibrate the floor luminosity sensors
 
-Proceed as explained in [Lesson 3](https://osoyoo.com/2022/07/05/v2-metal-chassis-mecanum-wheel-robotic-for-arduino-mega2560-lesson3-5-point-line-tracking/).
+Follow instructions in [Lesson 3](https://osoyoo.com/2022/07/05/v2-metal-chassis-mecanum-wheel-robotic-for-arduino-mega2560-lesson3-5-point-line-tracking/). The adjustment of the potentiometer can be quite sensitive. It may be helpful to place the robot on shims to raise it by a few millimeters to prevent it from moving when it detects the black line.
 
+# Center the head
+
+Place an object in front of the head. Switch the robot on. 
 
 # Calibrate the compass
 
@@ -46,7 +49,7 @@ _Figure 2: The Terminal window in PyCharm. The outcome string contains the field
 ## Calibrate the linear accelerometer offset
 
 To calibrate the linear accelerometer `x offset`:
-* Place the robot "on ramps" so that the wheels don't touch the floor and the robot won't move. Make sure it is horizontal to prevent the gravitational acceleration to affect the x acceleration measure.
+* Place the robot on shims so that the wheels don't touch the floor and the robot won't move. Make sure it is horizontal to prevent the gravitational acceleration to affect the x acceleration measure.
 * Remote control the robot to make it try to move forward and backward several times. Since it can't move, the robot may stop immediately because it believes that it is blocked by an obstacle. 
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
 The `min_x_acc` should be negative and corresponds to a maximum backwards acceleration. 
