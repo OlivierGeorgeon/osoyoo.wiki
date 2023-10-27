@@ -9,11 +9,15 @@ Small blue squares are compass points in an absolute position. The closest they 
 
 _Figure 1: Body Memory View. Large blue squares forming a circle: estimated positions of the south on each step relative to the robot's orientation. Small blue squares at the bottom: estimated positions of the south on each step in absolute position._
 
-To calibrate the compass: 
-* Remote control the robot to make it turn at least 8 times of 45° to see the circle of compass points in the Body Memory Window. 
+To calibrate the compass, remote control the robot to make it turn at least 8 times of 45°.
+
+If you can see the circle of blue squares in Body Memory Window: 
 * Select the Body Memory window and press key `O`. This will center the circle of compass points and display the message `Compass offset adjusted by (x, y)` at the bottom of the window.  
 * Add `x` to `COMPASS_X_OFFSET` and `y` to `COMPASS_Y_OFFSET` in `Robot_define.h`.
 * Download the Arduino code to the robot and relaunch the PC application.
+
+If you cannot see the circle of blue squares in Body Memory Window, or if pressing `O` returns an error message, then it means that the offset is too far off.
+* Use the values of `"compass_x"` and `"compass_y"` in the `Outcome string` as initial values of `COMPASS_X_OFFSET` and `y` to `COMPASS_Y_OFFSET`, and redo the procedure
 
 # Check the gyroscope calibration
 
