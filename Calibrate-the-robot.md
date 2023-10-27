@@ -4,7 +4,8 @@ Follow instructions in [Lesson 3](https://osoyoo.com/2022/07/05/v2-metal-chassis
 
 # Center the head
 
-Place an object in front of the head. Switch the robot on. 
+Place an object in front of the robot. Press `-` to remote control the robot to perform a scan.  
+Tighten the head on the servo axis such that the angle between the head direction and the robot x axis correspond to the value `"head_angle"` in the `outcome` string (Figure 2).
 
 # Calibrate the compass
 
@@ -50,7 +51,7 @@ _Figure 2: The Terminal window in PyCharm. The outcome string contains the field
 
 To calibrate the linear accelerometer `x offset`:
 * Place the robot on shims so that the wheels don't touch the floor and the robot won't move. Make sure it is horizontal to prevent the gravitational acceleration to affect the x acceleration measure.
-* Remote control the robot to make it try to move forward and backward several times. Since it can't move, the robot may stop immediately because it believes that it is blocked by an obstacle. 
+* Press `8` and `2` to remote control the robot to move forward and backward several times. Since it can't move, the robot may stop immediately because it believes that it is blocked by an obstacle. 
 * In the terminal, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
 The `min_x_acc` should be negative and corresponds to a maximum backwards acceleration. 
 * Add `(max_x_acc + min_x_acc)/2` to `ACCELERATION_X_OFFSET` in `Robot_define.h`. 
