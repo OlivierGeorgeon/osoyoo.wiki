@@ -4,7 +4,7 @@ Follow instructions in [Lesson 3](https://osoyoo.com/2022/07/05/v2-metal-chassis
 
 # Center the head
 
-Place an object in front of the robot. Press `-` to remote control the robot to perform a scan.  
+Place an object in front of the robot. Press `"-"` to remote control the robot to perform a scan.  
 Tighten the head on the servo axis such that the angle between the head direction and the robot x axis correspond to the value `"head_angle"` in the `outcome` string (Figure 2).
 
 # Calibrate the compass
@@ -21,8 +21,8 @@ _Figure 1: Body Memory View. Large blue squares forming a circle: estimated posi
 To calibrate the compass, remote control the robot to make it turn at least 8 times of 45°.
 
 If you can see the circle of blue squares (you may need to zoom out) in Body Memory Window: 
-* Select the Body Memory window and press key `O`. This will center the circle of compass points and display the message `Compass offset adjusted by (x, y)` at the bottom of the window.  
-* Add `x` to `COMPASS_X_OFFSET` and `y` to `COMPASS_Y_OFFSET` in `Robot_define.h`.
+* Select the Body Memory window and press `"O"`. This will center the circle of compass points and display the message `Compass offset adjusted by (x, y)` at the bottom of the window.  
+* Add `"x"` to `COMPASS_X_OFFSET` and `"y"` to `COMPASS_Y_OFFSET` in `Robot_define.h`.
 * Download the Arduino code to the robot and relaunch the PC application.
 
 If you cannot see the circle of blue squares in Body Memory Window, or if pressing `O` returns an error message, then it means that the offset is too far off.
