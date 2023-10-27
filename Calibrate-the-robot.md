@@ -17,7 +17,7 @@ If you can see the circle of blue squares (you may need to zoom out) in Body Mem
 * Download the Arduino code to the robot and relaunch the PC application.
 
 If you cannot see the circle of blue squares in Body Memory Window, or if pressing `O` returns an error message, then it means that the offset is too far off.
-* Use the values of `"compass_x"` and `"compass_y"` in the `Outcome string` as initial values of `COMPASS_X_OFFSET` and `y` to `COMPASS_Y_OFFSET`, and redo the procedure
+* Use the values of `"compass_x"` and `"compass_y"` (Figure 2) in the `Outcome string` as initial values of `COMPASS_X_OFFSET` and `y` to `COMPASS_Y_OFFSET`, and redo the procedure
 
 # Check the gyroscope calibration
 
