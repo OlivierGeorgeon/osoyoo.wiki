@@ -67,6 +67,9 @@ Don't mistake it with the library `ArduinoJSON` by Benoit Blanchon.
 This library handles the compass chip HMC5883L implemented in some of the GY-86 imu cards,
 It is available at https://github.com/jarzebski/Arduino-HMC5883L.
 
+![MMC5883](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/60a16258-e0a8-4620-ac8d-c8af734e09c9)
+Figure 3: The HMC5883L card with the chip labeled "L883".
+
 You need to find the offset values to calibrate the compass. I ran the demo file 
 https://github.com/jarzebski/Arduino-HMC5883L/tree/master/HMC5883L_calibrate_MPU6050
 and analyzed the logs in the console until I could find the right calibration values. 
