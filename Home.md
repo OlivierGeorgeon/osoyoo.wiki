@@ -70,16 +70,24 @@ It is available at https://github.com/jarzebski/Arduino-HMC5883L.
 ![MMC5883](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/60a16258-e0a8-4620-ac8d-c8af734e09c9)
 Figure 3: The HMC5883L card with the chip labeled `L883/2131`.
 
+If you have this chipset, include the following lines in `robot_define.h` for your robot:
+
+```
+#define ROBOT_HAS_MPU6050  true
+#define ROBOT_COMPASS_TYPE 1
+```
+
 ### MMC5883L
 
 This library handles the compass chip Duinotech MMC5883L implemented in some of imu cards. 
 I followed the [article by David Such](https://reefwing.medium.com/connecting-the-duinotech-3-axis-compass-to-an-arduino-b13c28d7d936) that lists the different compass chips. 
 I adapted this library from [his repo](https://github.com/Reefwing-Software/MMC5883MA-Arduino-Library). 
-I found the following calibration values:
+
+If you have this chipset, include the following lines in `robot_define.h` for your robot:
 
 ```
-#define COMPASS_X_OFFSET 7051
-#define COMPASS_Y_OFFSET 7306
+#define ROBOT_HAS_MPU6050  true
+#define ROBOT_COMPASS_TYPE 2
 ```
 
 # Local parameters
