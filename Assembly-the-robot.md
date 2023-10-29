@@ -1,8 +1,12 @@
 # Assembly the robot
 
 Follow the instructions provided by OSOYOO: 
+* Model 1 https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/
 
-https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/
+## Change the servo
+
+The servo `LACC200610` provided by Osoyoo was jittering when the wheels were moving. I replaced it with the `SG90` servo from my Elegoo kit. (This happened to two out of our three robots)
+
 
 # Modify some wiring
 
@@ -33,11 +37,6 @@ Table 2: IMU Wiring
 
 ![HMC5883L_wiring](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/ad768966-af8f-4bb0-853d-4555f6dd5da5)
 Figure 1: wiring of GY-86 imu
-
-
-# Change the servo
-
-The servo `LACC200610` provided by Osoyoo was jittering when the wheels were moving. I replaced it with the `SG90` servo from my Elegoo kit. (This happened to two out of our three robots)
 
 # Connect the color sensor
 
