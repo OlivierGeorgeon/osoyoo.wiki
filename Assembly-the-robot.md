@@ -21,18 +21,19 @@ Pin 13 was moved to pin 6 to avoid the head jittering when downloading the sketc
 
 # Connect the imu card
 
-I used the diagram provided with the ELEGOO Toolkit manual 
+Connect the IMU card as per Table 1 and Figure 1.
 
-![Cablage_GY521-MPU6050](https://user-images.githubusercontent.com/11695651/139856040-cc38e352-97ca-4730-ab1b-7e7a426d29b7.PNG)
+Table 1: IMU Wiring
+|GY-86 Imu|MEGA2560 ||
+|---|---|---|
+|Vcc|3v3| |
+|GND|GND| |
+|SCL|SCL| |
+|SDA|SDA| |
 
-Figure 1: wiring diagram of GY521 imu
+![HMC5883L_wiring](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/ad768966-af8f-4bb0-853d-4555f6dd5da5)
+Figure 1: wiring of GY-86 imu
 
-![Osoyoo_imu](https://user-images.githubusercontent.com/11695651/139856552-dfba9e76-688f-431d-bcc9-24b77fa530ab.jpg)
-
-Figure 2: Photo of the GY521 on the OSOYOO Robot with its pins soldered downwards
-
-![IMG-7160](https://user-images.githubusercontent.com/11695651/139857630-5b6ecc11-9203-4616-9dc1-58d508643d58.jpg)
-Figure 3: Photo of the GY-86 on the OSOYOO Robot with its pins soldered upwards
 
 # Change the servo
 
