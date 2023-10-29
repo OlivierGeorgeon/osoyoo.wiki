@@ -67,7 +67,7 @@ Don't mistake it with the library `ArduinoJSON` by Benoit Blanchon.
 This library handles the compass chip HMC5883L implemented in some of the GY-86 imu cards,
 It is available at https://github.com/jarzebski/Arduino-HMC5883L.
 
-![MMC5883](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/60a16258-e0a8-4620-ac8d-c8af734e09c9)
+![HMC5883L](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/24b12222-5fbb-4bd5-b937-51daeec2cbbb)
 Figure 3: The HMC5883L card with the chip labeled `L883/2131`.
 
 If you have this chipset, include the following lines in `robot_define.h` for your robot:
