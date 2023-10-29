@@ -2,6 +2,7 @@
 
 Follow the instructions provided by OSOYOO: 
 * Model 1 https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/
+* Model 2 https://osoyoo.com/2022/07/05/v2-metal-mecanum-wheel-robotic-lesson1-robot-car-assembly-model-2021006600/
 
 ## Change the servo
 
