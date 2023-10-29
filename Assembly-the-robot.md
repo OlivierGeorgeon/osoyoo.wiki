@@ -4,7 +4,7 @@ Follow the instructions provided by OSOYOO:
 * [Model 1](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/)
 * [Model 2](https://osoyoo.com/2022/07/05/v2-metal-mecanum-wheel-robotic-lesson1-robot-car-assembly-model-2021006600/)
 
-## Change the servo
+## Optionally change the servo
 
 The servo `LACC200610` provided by Osoyoo was jittering when the wheels were moving. I replaced it with the `SG90` servo from my Elegoo kit. (This happened to two out of our three robots)
 
