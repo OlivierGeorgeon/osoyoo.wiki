@@ -21,15 +21,15 @@ Pin 13 was moved to pin 6 to avoid the head jittering when downloading the sketc
 
 # Connect the imu card
 
-Connect the IMU card as per Table 1 and Figure 1.
+Connect the IMU card to the wifi Shield following Table 1 and Figure 1.
 
 Table 1: IMU Wiring
-|GY-86 Imu|MEGA2560 ||
-|---|---|---|
-|Vcc|3v3| |
-|GND|GND| |
-|SCL|SCL| |
-|SDA|SDA| |
+|GY-86 Imu|MEGA2560 Wifi Shield|
+|---|---|
+|Vcc|3v3|
+|GND|GND|
+|SCL|SCL|
+|SDA|SDA|
 
 ![HMC5883L_wiring](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/ad768966-af8f-4bb0-853d-4555f6dd5da5)
 Figure 1: wiring of GY-86 imu
