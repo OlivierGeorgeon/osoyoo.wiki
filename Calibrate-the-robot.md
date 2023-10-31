@@ -6,7 +6,7 @@ Follow instructions in [Lesson 3](https://osoyoo.com/2022/07/05/v2-metal-chassis
 
 Place an object in front of the robot. Press `"-"` to remote control the robot to perform a scan and align its head towards the object.
 Switch off the robot.
-Tighten the head on the servo axis such that the angle between the head direction and the robot x axis correspond to the value `"head_angle"` in the `outcome` string (Figure 2).
+Tighten the head on the servo axis such that the angle between the head direction and the robot x axis correspond to the value `"head_angle"` in the `outcome` string (Figure 2). Positive angles correspond to the robot looking to the left (trignonometric direction). `0` is centered. 
 
 # Calibrate the compass
 
