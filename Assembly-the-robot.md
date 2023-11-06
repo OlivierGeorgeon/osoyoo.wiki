@@ -66,7 +66,18 @@ More information on the [TCS34725 adafruit webpage](https://learn.adafruit.com/a
 
 # The emotion LED
 
-Install a common cathode rgb led as shown in Figure 5. 
+Install a common cathode rgb led as shown below. 
+
+![rgb](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/c9c52a55-6352-4033-ab9d-d28f2acd3f0a)
+Figure 5: RGB LED wiring diagram
+
+Table 3: RGB LED connections
+|RGB LED | |MEGA2560|
+|---|---|---|
+|Blue|| 3 |
+|Green|| 4 |
+|GND|10kΩ resistor| GND |
+|Red|| 6 |
 
 ![IMG_8684](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/e21755d3-1f04-483c-b324-0aba3f3e01e3)
-Figure 5: The common cathode rgb led on pins 2, 3, 5, and its cathode connected to the ground via a 10kΩ resistor.
+Figure 6: The common cathode rgb led on pins 2, 3, 5, and its cathode connected to the ground via a 10kΩ resistor.
