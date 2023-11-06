@@ -83,7 +83,7 @@ This library handles the compass chip Duinotech MMC5883L implemented in some of 
 I followed the [article by David Such](https://reefwing.medium.com/connecting-the-duinotech-3-axis-compass-to-an-arduino-b13c28d7d936) that lists the different compass chips. 
 I adapted this library from [his repo](https://github.com/Reefwing-Software/MMC5883MA-Arduino-Library). 
 
-![IMU](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/36a6ef3e-a623-4af7-b8be-5ce3061bfb20)
+![IMU](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/0c10efe5-a1a0-416b-8148-61d245ccc14f)
 Figure 4: The IMU card with the compass chip labeled 5883/601X
 
 If you have this chipset, include the following lines in `robot_define.h` for your robot:
