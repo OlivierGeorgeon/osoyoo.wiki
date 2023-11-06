@@ -70,7 +70,7 @@ Install a common cathode RGB LED as shown below.
 
 ![rgb](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/c9c52a55-6352-4033-ab9d-d28f2acd3f0a)
 
-Figure 5: RGB LED with flat side on the left.
+Figure 5: RGB LED with flat side on the left. The cathode is the longest lead.
 
 Table 3: RGB LED connections
 |RGB LED | |MEGA2560|
