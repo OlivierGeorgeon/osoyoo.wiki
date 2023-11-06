@@ -68,7 +68,7 @@ This library handles the compass chip HMC5883L implemented in some of the GY-86 
 It is available at https://github.com/jarzebski/Arduino-HMC5883L.
 
 ![HMC5883L](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/24b12222-5fbb-4bd5-b937-51daeec2cbbb)
-Figure 3: The HMC5883L card with the chip labeled `L883/2131`.
+Figure 3: The IMU card with the compass chip labeled `L883/2131`.
 
 If you have this chipset, include the following lines in `robot_define.h` for your robot:
 
@@ -82,6 +82,9 @@ If you have this chipset, include the following lines in `robot_define.h` for yo
 This library handles the compass chip Duinotech MMC5883L implemented in some of imu cards. 
 I followed the [article by David Such](https://reefwing.medium.com/connecting-the-duinotech-3-axis-compass-to-an-arduino-b13c28d7d936) that lists the different compass chips. 
 I adapted this library from [his repo](https://github.com/Reefwing-Software/MMC5883MA-Arduino-Library). 
+
+![IMU](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/36a6ef3e-a623-4af7-b8be-5ce3061bfb20)
+Figure 4: The IMU card with the compass chip labeled 5883/601X
 
 If you have this chipset, include the following lines in `robot_define.h` for your robot:
 
