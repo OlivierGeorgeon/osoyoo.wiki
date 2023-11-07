@@ -70,7 +70,7 @@ It is available at https://github.com/jarzebski/Arduino-HMC5883L.
 ![HMC5883L](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/24b12222-5fbb-4bd5-b937-51daeec2cbbb)
 Figure 3: The IMU card with the compass chip labeled `L883/2131`.
 
-If you have this chipset, include the following lines in `robot_define.h` for your robot:
+If your compass chip begins with `L883`, include the following lines in `robot_define.h` for your robot:
 
 ```
 #define ROBOT_HAS_MPU6050  true
@@ -84,9 +84,9 @@ I followed the [article by David Such](https://reefwing.medium.com/connecting-th
 I adapted this library from [his repo](https://github.com/Reefwing-Software/MMC5883MA-Arduino-Library). 
 
 ![IMU](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/0c10efe5-a1a0-416b-8148-61d245ccc14f)
-Figure 4: The IMU card with the compass chip labeled 5883/601X
+Figure 4: The IMU card with the compass chip labeled `5883/601X`.
 
-If you have this chipset, include the following lines in `robot_define.h` for your robot:
+If your compass chip begins with `5883`, include the following lines in `robot_define.h` for your robot:
 
 ```
 #define ROBOT_HAS_MPU6050  true
