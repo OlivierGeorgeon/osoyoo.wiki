@@ -6,7 +6,7 @@ Follow the instructions provided by OSOYOO:
 
 ## Optionally change the servo
 
-The servo `LACC200610` provided by Osoyoo was jittering when the wheels were moving. I replaced it with the `SG90` servo from my Elegoo kit.
+The servo `LACC200610` provided by Osoyoo was jittering when the wheels were moving. I replaced it with the `SG90` servo from my Elegoo kit, which solved the problem.
 
 
 # Modify some wiring
