@@ -115,7 +115,3 @@ Alternatively, to let the robot provide its own wifi `osoyoo_robot` as an access
 The robot's IP address will show in the serial terminal: 
 
 ![serial](https://user-images.githubusercontent.com/11695651/125335179-8bf45f80-e34c-11eb-84e1-4c4423807d77.PNG)
-
-# Test the wifi connexion with the PC
-
-Follow this tutorial 
