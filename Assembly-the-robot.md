@@ -73,7 +73,7 @@ Install a common cathode RGB LED as shown below.
 Figure 5: RGB LED with flat side on the left. The cathode is the longest lead.
 
 Table 3: RGB LED connections
-|RGB LED | |MEGA2560|
+|RGB LED | |MEGA2560 / Wifi shield|
 |---|---|---|
 |Blue|| 2 |
 |Green|| 3 |
