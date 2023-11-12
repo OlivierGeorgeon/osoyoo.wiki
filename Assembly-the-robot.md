@@ -20,9 +20,9 @@ Table 1: Wiring modification
 |6|25| Rear  Right Motor direction pin 2|
 |13|6|Head servo pin|
 
-Pins 5 and 6 were moved to 23 and 25 because they don't need the PWM functionality. Make sure the file `Robot_define.h` is configured accordingly.
+Pins 5 and 6 were moved to 23 and 25 because they don't need the PWM functionality. These pins are declared in the file `wheel.h`.
 
-Pin 13 was moved to pin 6 to avoid the head jittering when downloading the sketch. Make sure the `ROBOT_SERVO_PIN` is configured accordingly in file `Robot_define.h`.
+Pin 13 was moved to pin 6 to avoid the head jittering when downloading the sketch. This pin is declared in the file `Robot_define.h`.
 
 # Connect the imu card
 
