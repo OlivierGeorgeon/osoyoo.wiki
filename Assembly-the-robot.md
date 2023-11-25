@@ -49,10 +49,10 @@ For the power line, I used the 3v yellow PINs on the Wifi Shield.
 Alternatively, the VIN PIN can be connected to a 5V PIN (red).
 
 ![IMG_8115](https://user-images.githubusercontent.com/11695651/229270982-c6d02f3a-db68-4b3a-a110-0910c88de84a.JPG)
-Figure 4: TCS34725 mounted on two 40 mm pillars between the front wheel motors
+Figure 4: TCS34725 color sensor mounted on two 40 mm pillars between the front wheel motors
 
 ![IMG_8111](https://user-images.githubusercontent.com/11695651/229271282-8f59b321-83d1-41a0-b1b4-20df9120ef7a.JPG)
-Figure 5: TCS34725 to Arduino MEGA wiring
+Figure 5: TCS34725 color sensor to Arduino MEGA wiring
 
 Table 2: PIN connection
 |TCS34725 |MEGA2560 ||
