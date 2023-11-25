@@ -27,7 +27,7 @@ Pin 13 was moved to pin 6 to avoid the head jittering when downloading the sketc
 # Connect the IMU card
 
 Connect the IMU card to the wifi Shield following Table 2 and Figure 1. 
-Note that the calibration offset will vary significantly depending on the position of the card on the robot. 
+Note that the calibration offset varies significantly depending on the position of the card on the robot. 
 
 Table 2: IMU Wiring
 |GY-86 Imu|MEGA2560 Wifi Shield|
