@@ -24,9 +24,10 @@ Pins 5 and 6 were moved to 23 and 25 because they don't need the PWM functionali
 
 Pin 13 was moved to pin 6 to avoid the head jittering when downloading the sketch. This pin is declared in the file `Robot_define.h`.
 
-# Connect the imu card
+# Connect the IMU card
 
-Connect the IMU card to the wifi Shield following Table 2 and Figure 1.
+Connect the IMU card to the wifi Shield following Table 2 and Figure 1. 
+Note that the calibration offset will vary significantly depending on the position of the card on the robot. 
 
 Table 2: IMU Wiring
 |GY-86 Imu|MEGA2560 Wifi Shield|
