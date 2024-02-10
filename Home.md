@@ -97,7 +97,7 @@ If your compass chip begins with `5883`, include the following lines in `robot_d
 
 ## Wifi 
 
-In the `autocat_enacter` folder, next to the `autocat_enacter.ino` file, create the file `arduino_secrets.h` 
+In the `autocat_enacter\src\wifi` folder, next to the `WifiCat.cpp` and `WifiCat.h` files, create the file `arduino_secrets.h` 
 
 To let the robot connect to your own wifi as a station (STA), `arduino_secrets.h` must contain:
 
