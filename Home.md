@@ -13,6 +13,10 @@ You can clone the project directly from within Pycharm as explained in [Pycharm 
 
 Github address: https://github.com/OlivierGeorgeon/osoyoo.git
 
+## Install the required packets
+```
+pip install -r requirements.txt
+```
 ## Configure Arduino IDE
 
 If, like me, you are using Pycharm as your Arduino editor, in the Arduino IDE preferences, check "Use an external editor".
