@@ -26,7 +26,7 @@ pip install -r requirements.txt
 
 If you are editing your Arduino project in another IDE like Pycharm, then check "Use an external editor" in the Arduino IDE preferences.
 
-# Install the Arduino libraries
+## Install the Arduino libraries
 
 This project uses the following libraries: 
 
