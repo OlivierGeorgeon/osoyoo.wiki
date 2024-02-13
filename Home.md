@@ -21,9 +21,10 @@ Or you can execute this command in the project directory:
 ```
 pip install -r requirements.txt
 ```
-## Configure Arduino IDE
 
-If, like me, you are using Pycharm as your Arduino editor, in the Arduino IDE preferences, check "Use an external editor".
+# Setup the Arduino IDE
+
+If you are editing your Arduino project in another IDE like Pycharm, then check "Use an external editor" in the Arduino IDE preferences.
 
 # Install the Arduino libraries
 
