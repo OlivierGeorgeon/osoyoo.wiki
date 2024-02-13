@@ -13,7 +13,7 @@ You can clone the project directly from within Pycharm as explained in [Pycharm 
 
 Github address: https://github.com/OlivierGeorgeon/osoyoo.git
 
-## Install the required packets
+## Install the required packages
 
 Execute this command in the project directory: 
 
