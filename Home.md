@@ -15,7 +15,8 @@ Github address: https://github.com/OlivierGeorgeon/osoyoo.git
 
 ## Install the required packages
 
-Execute this command in the project directory: 
+After cloning the project, PyCharm may automatically propose you to install the required packages. 
+Or you can execute this command in the project directory: 
 
 ```
 pip install -r requirements.txt
