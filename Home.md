@@ -39,6 +39,7 @@ This project uses the following libraries:
 |MPU6050 | Inertial Measurement Unit | Included in our project repository |
 |HLC5883L | Compass | [jarzebski github](https://github.com/jarzebski/Arduino-HMC5883L) |
 |MMC5883 | Compass |  Included in our project repository |
+|Adafruit_TCS34725| Color sensor | Arduino IDE Library manager |
 
 Follow the [Osoyoo introduction lessons](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robotic-kit-v1/) to install the libraries needed by the regular Osoyoo Robot:  
 
