@@ -32,7 +32,7 @@ This project uses the following libraries:
 
 |Library| Function | Where to find it |
 |---|---|---|
-|Servo  |   | Installed by default with the Arduino IDE|
+|Servo  | Servo motor  | Installed by default with the Arduino IDE|
 |HC-SR04| Ultrasonic telemeter| Regular Osoyoo robot|
 |WifiEsp-master| Wifi Shield | Regular Osoyoo robot ([Lesson 5](https://osoyoo.com/2019/11/08/omni-direction-mecanum-wheel-robot-car-kit-v1-lesson-5-wifi-control-robot-car/)  : [WiFiEsp-master.zip](https://osoyoo.com/driver/mecanum_metal_chassis/for_mega2560/WiFiEsp-master.zip))|
 |Arduino_JSON | JSON  | Arduino IDE Library manager|
