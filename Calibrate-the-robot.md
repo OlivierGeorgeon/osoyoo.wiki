@@ -33,7 +33,7 @@ If you can see the circle of blue squares (you may need to zoom out) in Body Mem
 * Download the Arduino code to the robot and relaunch the PC application.
 
 If you cannot see the circle of blue squares in Body Memory Window, or if pressing `O` returns an error message, then it means that the offset is too far off.
-* Use the values of `"compass_x"` and `"compass_y"` (Figure 2) in the `Outcome string` as initial values of `COMPASS_X_OFFSET` and `COMPASS_Y_OFFSET`, and redo the procedure
+* Use the values of `"compass_x"` and `"compass_y"` (Figure 2) in the `Outcome` packet as initial values of `COMPASS_X_OFFSET` and `COMPASS_Y_OFFSET`, and redo the procedure
 
 # Check the gyroscope calibration
 
@@ -47,7 +47,7 @@ On average, we observe a difference on the order of 1 or 2 degrees, which is fin
 # Calibrate the linear accelerometer
 
 We use the linear accelerometer to detect impacts with obstacles. 
-Figure 2 shows an example `Outcome` string received by the PC from the robot. 
+Figure 2 shows an example `Outcome` packet received by the PC from the robot. 
 The non-nul `impact` field indicates that the robot detected an impact.
 
 ![Figure_console_outcome](https://github.com/OlivierGeorgeon/osoyoo/assets/11695651/237de0cf-c9bc-4d4c-b75c-5e86f7fe4299)
@@ -59,7 +59,7 @@ _Figure 2: The Terminal window in PyCharm. The outcome packet contains the field
 To calibrate the linear accelerometer `x offset`:
 * Place the robot on shims so that the wheels don't touch the floor and the robot won't move. Make sure it is horizontal to prevent the gravitational acceleration to affect the x acceleration measure.
 * Press `8` and `2` to remote control the robot to move forward and backward several times. Since it can't move, the robot may stop immediately because it believes that it is blocked by an obstacle. 
-* In the terminal, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
+* In the terminal, find the `max_x_acc` and `min_x_acc` in the `Outcome` packet. 
 The `min_x_acc` should be negative and corresponds to a maximum backwards acceleration. 
 * Add `(max_x_acc + min_x_acc)/2` to `ACCELERATION_X_OFFSET` in `Robot_define.h`. 
 For example, with the values obtained in Figure 2, the value `(-46-66)/2=-56` must be added to `ACCELERATION_X_OFFSET`.
@@ -74,7 +74,7 @@ Download the Arduino code to the robot.
 The accelerometer x impact threshold is the threshold of deceleration beyond which an impact outcome is triggered. 
 To calibrate this threshold:
 * Remote control the robot to move forward and backward and to bump into an obstacle.
-* In the Terminal window, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
+* In the Terminal window, find the `max_x_acc` and `min_x_acc` in the `Outcome` packet. 
 Now these values incorporate the offset defined previously.
 * When the robot bumps into an obstacle while moving forward, the strong deceleration causes `min_x_acc` to have a high negative value. 
 The `impact` outcome is triggered when `min_x_acc < -ACCELERATION_X_IMPACT_THRESHOLD`.
@@ -90,7 +90,7 @@ Download the Arduino code to the robot.
 The accelerometer x block threshold is the threshold beneath which the impact outcome is triggered if the robot cannot accelerate because it is blocked by an obstacle. To calibrate this threshold:
 * Place the robot against an obstacle.
 * Remote control the robot to try to move forward.
-* In the Terminal window, find the `max_x_acc` and `min_x_acc` in the `Outcome` string. 
+* In the Terminal window, find the `max_x_acc` and `min_x_acc` in the `Outcome` packet. 
 * When the robot tries to move forward but is blocked by an obstacle, the x acceleration will remain low. 
 The `impact` outcome is triggered when `max_x_acc < ACCELERATION_X_BLOCK_THRESHOLD` during the initial 100 milliseconds.
 * When the robot tries to move backward but is blocked by an obstacle, the x acceleration will remain at a low negative value. 
