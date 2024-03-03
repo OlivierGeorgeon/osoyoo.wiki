@@ -12,7 +12,7 @@ Follow instructions in [Lesson 3](https://osoyoo.com/2022/07/05/v2-metal-chassis
 
 Place the robot on a white sheet of paper. 
 Press `"-"` to remote control the robot to perform a scan while staying in place. 
-In `RobotDefine.h`, set the values of `WHITE_RED`, `WHITE_GREEN`, and `WHITE_BLUE` respectively to the values of `"red"`, `"green"`, and `"blue"` in the `outcome` string read in the terminal.
+In `RobotDefine.h`, set the values of `WHITE_RED`, `WHITE_GREEN`, and `WHITE_BLUE` respectively to the values of `"red"`, `"green"`, and `"blue"` in the `outcome` packet read in the terminal.
 
 # Calibrate the compass
 
